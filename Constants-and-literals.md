@@ -39,3 +39,11 @@ Since there are other ways to handle the exceptional cases, literal values are i
 	desired temp = 350.0  // Not legal!
 
 is not legal.   We’ll return to this example with a better solution, but first let’s take into account all the other cases and exceptions.
+
+### [Instance attribute creation values]()
+
+### [Boolean values]()
+
+### [Special values]()
+
+### [Enumerated values]()
