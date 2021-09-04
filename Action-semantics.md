@@ -30,7 +30,7 @@ Here we assume that Scale and Filter are methods of the local class. Both x and 
 
 Now let’s take a look at one of the activities defined in the Air Traffic Control example from the Models to Code book.
 
-<img>
+[[images/action-semantics-20.png]]
 
 The activity must migrate an instance of Off Duty Controller to an instance of On Duty Controller.
 
