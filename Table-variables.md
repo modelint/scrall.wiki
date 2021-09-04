@@ -3,7 +3,7 @@
 A *table variable* holds a value referred to in relational theory as a *relation*. A relation comprises a *heading* consisting of zero or more attribute:data type pairs and a *body* consisting of zero or more tuples, where each tuple supplies a value for each element in the heading.
 
 Here is an example relation drawn as a table:
-![](table1.png)
+[[images/table-variables-10.png]]
 
 
 Table variables are useful for selecting, updating, computing and otherwise manipulating class model data. Standard relational operators such as restrict, project, join, union, intersect, extend and subtract are supported in Scrall. These operations are all closed under relations so that the result of any relational operation is another relation. Nested relational expressions are then possible.
@@ -36,7 +36,7 @@ In this example all **ID**, **Pressure** and **Temperature** values for Tank obj
 	H { ID ; Nominal, Pressure ; PSI, Temperature ; Degrees celsius }, B { T { ( ID ; 12 ), ( Pressure ; 2500.0 ), ( Temperature ; 87.3 ) }, T { ( Temperature ; 32.9 ), ( ID ; 22 ), ( Pressure ; 1002.98 ) } }
 
 This is, of course, a lot easier to visualize as a table:
-![](table2.png)
+[[images/table-variables-20.png]]
 
 
 Here, a single attribute is extracted from a related class:
