@@ -2,7 +2,7 @@
 
 When we draw an activity’s data flow diagram, an action may  output one or more intermediate results which are later referenced as inputs to one or more other actions in the same activity.
 
-(img)
+[[images/variables-10.png]]
 
 Named flows or data stores may be represented by temporary variables in action language. Input to a store may be represented by an assignment statement with the variable on the LHS. Output from a store may appear in text as a variable reference within one or more nested actions.
 
