@@ -4,4 +4,4 @@ To use Scrall effectively, it is critical to understand the underlying model sem
 
 ### [State model semantics]()
 
-### [Action semantics]()
+### [Action semantics](https://github.com/modelint/scrall/wiki/Action-semantics)
