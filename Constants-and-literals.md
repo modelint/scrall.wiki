@@ -40,10 +40,10 @@ Since there are other ways to handle the exceptional cases, literal values are i
 
 is not legal.   We’ll return to this example with a better solution, but first let’s take into account all the other cases and exceptions.
 
-### [Instance attribute creation values]()
+### [Instance attribute creation values](https://github.com/modelint/scrall/wiki/Instance-attribute-creation-values)
 
-### [Boolean values]()
+### [Boolean values](https://github.com/modelint/scrall/wiki/Boolean-values)
 
-### [Special values]()
+### [Special values](https://github.com/modelint/scrall/wiki/Special-values)
 
-### [Enumerated values]()
+### [Enumerated values](https://github.com/modelint/scrall/wiki/Enumerated-values)
