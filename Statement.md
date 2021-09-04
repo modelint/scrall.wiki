@@ -1,0 +1,3 @@
+The concept of a statement and a line are purely textual grouping artifacts having nothing to do with data flow semantics. A statement is a segment of a data flow diagram typically starting with a flow or process and ending with another action or group of actions. A single statement may be spread across multiple lines of text.
+
+A group of actions is collected together in an action block as indicated by `{}` braces.
