@@ -16,7 +16,7 @@ Much of what you want to accomplish can be performed with instance sets, so you 
 
 ### [Join](https://github.com/modelint/scrall/wiki/Join)
 
-### [Join](https://github.com/modelint/scrall/wiki/Rename)
+### [Rename](https://github.com/modelint/scrall/wiki/Rename)
 
 ### [Extent](https://github.com/modelint/scrall/wiki/Extend)
 
