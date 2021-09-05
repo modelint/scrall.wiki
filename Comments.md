@@ -1,0 +1,1 @@
+Comments start anywhere in a line with the `//` characters.  Anything after those characters will be treated as part of the comment up to the next newline.  `/*` `*/` style comments are NOT supported due to the usual problems these cause.
