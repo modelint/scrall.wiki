@@ -4,7 +4,7 @@
 + [[Guiding principles]]
 
 ### Model semantics
-+ [[Executable UML]]
++ [Executable UML](https://github.com/modelint/scrall/wiki/Executable-UML-Semantics)
 + [[Class model semantics]]
 + [[State model semantics]]
 + [[Action semantics]]
