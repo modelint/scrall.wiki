@@ -1,5 +1,5 @@
-### [Signal to each member of an instance set]()
+### [Signal to each member of an instance set](https://github.com/modelint/scrall/wiki/Signal-to-each-member-of-an-instance-set)
 
-### [Delayed signals]()
+### [Sending a delayed signal](https://github.com/modelint/scrall/wiki/Sending-a-delayed-signal)
 
-### [Signal to an assigner]()
+### [Signal to an assigner](https://github.com/modelint/scrall/wiki/Sending-a-signal-to-an-assigner-state-machine)
