@@ -3,7 +3,7 @@ Models to Code (With No Mysterious Gaps), Leon Starr, Andrew Mangogna, Stephen J
 
 Executable UML: A Foundation for Model Driven Architecture, , Stephen J. Mellor, Marc Balcer, Addison-Wesley 2002, ISBN 0201748045
 
-[Elevator 3 Case Study]()
+[Elevator 3 Case Study](https://github.com/modelint/elevator)
 
 ### Relational Theory and Predicate Logic
 Relational Theory for Computer Professionals, C.J. Date, O’Reilly 2013
