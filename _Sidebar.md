@@ -34,9 +34,10 @@
 + [Comments](https://github.com/modelint/scrall/wiki/Comments)
 
 ### Accessing the class model
-#### [Finding instances](https://github.com/modelint/scrall/wiki/Finding-instances)
-#### [Attribute access](https://github.com/modelint/scrall/wiki/Attribute-access)
-
++ [Finding instances](https://github.com/modelint/scrall/wiki/Finding-instances)
++ [Attribute access](https://github.com/modelint/scrall/wiki/Attribute-access)
++ [Creation and deletion](https://github.com/modelint/scrall/wiki/Creation-and-deletion)
++ [Subclass migration](https://github.com/modelint/scrall/wiki/Subclass-migration)
 
 
 
