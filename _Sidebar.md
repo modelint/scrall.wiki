@@ -81,7 +81,7 @@
 + Signals
   + [[Signal to each member of an instance set]]
   + [[Sending a delayed signal]]
-  + [[Sending a signal to an assigner atate machine]]
+  + [[Sending a signal to an assigner state machine]]
 + [[Scrall has no for_each action]]
 + [[Iteration]]
 
