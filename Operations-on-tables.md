@@ -15,3 +15,15 @@ Much of what you want to accomplish can be performed with instance sets, so you 
 ### [Set comparisons on tables](https://github.com/modelint/scrall/wiki/Set-comparisons-on-tables)
 
 ### [Join](https://github.com/modelint/scrall/wiki/Join)
+
+### [Join](https://github.com/modelint/scrall/wiki/Rename)
+
+### [Extent](https://github.com/modelint/scrall/wiki/Extend)
+
+### [Aggregation](https://github.com/modelint/scrall/wiki/Aggregation)
+
+### [Rank](https://github.com/modelint/scrall/wiki/Rank)
+
+### [Image](https://github.com/modelint/scrall/wiki/Image)
+
+### [Join](https://github.com/modelint/scrall/wiki/Join)
