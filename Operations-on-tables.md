@@ -25,5 +25,3 @@ Much of what you want to accomplish can be performed with instance sets, so you 
 ### [Rank](https://github.com/modelint/scrall/wiki/Rank)
 
 ### [Image](https://github.com/modelint/scrall/wiki/Image)
-
-### [Join](https://github.com/modelint/scrall/wiki/Join)
