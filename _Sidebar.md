@@ -1,5 +1,5 @@
 ### Introduction
-+ [[Scrall and Executable UML]]
++ [Scrall and Executable UML](https://github.com/modelint/scrall/wiki#scrall-and-executable-uml)
 + [[Terminology]]
 + [[Guiding principles]]
 
