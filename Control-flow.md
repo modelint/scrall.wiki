@@ -13,3 +13,5 @@ Control is visualized in a data flow diagram as a dashed line that delivers eith
 ### [Conditional execution](https://github.com/modelint/scrall/wiki/Conditional-execution)
 
 ### [Signals](https://github.com/modelint/scrall/wiki/Sending-signals)
+
+### [Scrall has no for-each action](https://github.com/modelint/scrall/wiki/Scrall-has-no-for-each-action)
