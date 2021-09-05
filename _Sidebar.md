@@ -78,7 +78,10 @@
 + [[Execution order]]
 + [[Sequential execution]]
 + [[Conditional execution]]
-+ [[Sending signals]]
++ Signals
+  + [[Signal to each member of an instance set]]
+  + [[Sending a delayed signal]]
+  + [[Signal to an assigner]]
 + [[Scrall has no for_each action]]
 + [[Iteration]]
 
