@@ -67,7 +67,7 @@
 ### Data flow
 + [[Input values]]
 + [[Signatures and name doubling]]
-+ [[Output values]]
++ Output values
   + [[Scalar output]]
   + [[Table output]]
   + [[Instance set output]]
