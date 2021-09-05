@@ -52,7 +52,7 @@ valve open ? close -> : open -> my valve
 
 Either formulation works.
 
-### Subclass cases
+## Subclass cases
 
 A superclass instance’s activity may behave differently depending on the associated subclass instance. The `?` symbol can be postfixed on a generalization relationship name to generate a case for each modeled subclass name on that relationship.
 
