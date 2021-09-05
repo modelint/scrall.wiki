@@ -64,4 +64,12 @@
   + [[Aggregation]]
   + [[Rank]]
   + [[Image]]
+### Data flow
++ [[Input values]]
++ [[Signatures and name doubling]]
++ [[Output values]]
+  + [[Scalar output]]
+  + [[Table output]]
+  + [[Instance set output]]
+  + [[Boolean evaluation output]]
 
