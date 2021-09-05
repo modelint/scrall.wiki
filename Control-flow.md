@@ -8,6 +8,6 @@ Control is visualized in a data flow diagram as a dashed line that delivers eith
 
 ### [Execution order](https://github.com/modelint/scrall/wiki/Execution-order)
 
-### [Sequential execution)(https://github.com/modelint/scrall/wiki/Sequential-execution)
+### [Sequential execution](https://github.com/modelint/scrall/wiki/Sequential-execution)
 
-### [Conditional execution(https://github.com/modelint/scrall/wiki/Conditional-execution)
+### [Conditional execution](https://github.com/modelint/scrall/wiki/Conditional-execution)
