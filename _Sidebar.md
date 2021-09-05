@@ -68,8 +68,10 @@
 + [[Input values]]
 + [[Signatures and name doubling]]
 + Output values
-  + [[Scalar output]]
-  + [[Table output]]
-  + [[Instance set output]]
-  + [[Boolean evaluation output]]
+  + [[Declaring output values]]
+  + Output parameters
+    + [[Scalar output]]
+    + [[Table output]]
+    + [[Instance set output]]
+    + [[Boolean evaluation output]]
 
