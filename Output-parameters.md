@@ -1,7 +1,7 @@
-### [Scalar output]()
+### [Scalar output](https://github.com/modelint/scrall/wiki/Scalar-output)
 
-### [Table output]()
+### [Table output](https://github.com/modelint/scrall/wiki/Table-output)
 
-### [Instance set output]()
+### [Instance set output](https://github.com/modelint/scrall/wiki/Instance-set-output)
 
-### [Boolean output]()
+### [Boolean output](https://github.com/modelint/scrall/wiki/Boolean-evaluation-output)
