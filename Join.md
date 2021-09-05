@@ -2,7 +2,7 @@ Given two tables t1 and t2 with zero or more attributes in common (same name, sa
 
 You can imagine the join symbol `##` as depicting two tables joined together. 
 
-![](atc_migrate_cd.png)
+[[images/table-operations-10.png]]
 
 	t #= Air Traffic Controller ## On Duty Controller
 
