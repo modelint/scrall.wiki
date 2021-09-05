@@ -54,3 +54,15 @@
 ### Operations on non-scalar values
 + [[Operations on instance sets]]
 + [[Operations on tables]]
+  + [[Creating a table from a class]]
+  + [[Creating a table with a definition]]
+  + [[Converting a table into a class]]
+  + [[Set operations on tables]]
+  + [[Set comparisons on tables]]
+  + [[Join]]
+  + [[Rename]]
+  + [[Extent]]
+  + [[Aggregation]]
+  + [[Rank]]
+  + [[Image]]
+
