@@ -4,7 +4,7 @@ In this manner, a small set of fundamental building block actions can be combine
 
 ### [Finding instances](https://github.com/modelint/scrall/wiki/Finding-instances)
 
-### [Attribute access]()
+### [Attribute access](https://github.com/modelint/scrall/wiki/Attribute-access)
 
 ### [Creation and deletion]()
 
