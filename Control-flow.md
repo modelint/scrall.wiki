@@ -11,3 +11,5 @@ Control is visualized in a data flow diagram as a dashed line that delivers eith
 ### [Sequential execution](https://github.com/modelint/scrall/wiki/Sequential-execution)
 
 ### [Conditional execution](https://github.com/modelint/scrall/wiki/Conditional-execution)
+
+### [Signals](https://github.com/modelint/scrall/wiki/Sending-signals)
