@@ -9,6 +9,7 @@ The complete table access format including rename is \<table\>[fromName \>\> toN
 We use the `>>` rename operator on Arrival.Aircraft to yield a table whose header matches the projection on Aircraft.Tail number. Then we subtract the set of Arrival tail numbers from the set of all Aircraft tail numbers to yield all Tail numbers not scheduled to arrive.
 
 Here’s one such example:
+
 [[images/table-operations-20.png]]
 
 To create a table of ATC ID’s matched with station locations, we could do this:
