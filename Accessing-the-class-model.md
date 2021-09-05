@@ -3,3 +3,9 @@ We access the class model to create or delete instances or to read or update att
 In this manner, a small set of fundamental building block actions can be combined to perform powerful class model access operations. We’ll define those building blocks in this section.
 
 ### [Finding instances]()
+
+### [Attribute access]()
+
+### [Creation and deletion]()
+
+### [Subclass migration]()
