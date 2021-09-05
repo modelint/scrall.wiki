@@ -1,4 +1,4 @@
-### Enumeration cases
+## Enumeration cases
 
 The `?` operator, when appended to a scalar variable typed with an enumeration, designates a decision based on the variable value, much like a case/switch statement that you might find in a programming language.
 
