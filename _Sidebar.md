@@ -51,8 +51,9 @@
   + [[Association class creation]]
   + [[Generalization classes]]
 + [[Subclass migration]]
-### Operations on non-scalar values
+### Operations on instance sets
 + [[Operations on instance sets]]
+### Operations on tables
 + [[Operations on tables]]
   + [[Creating a table from a class]]
   + [[Creating a table with a definition]]
