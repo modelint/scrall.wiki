@@ -35,8 +35,11 @@
 ### Accessing the class model
 + [[Finding instances]]
   + [[Starting from a class]]
+  + [[Starting from the local instance]]
   + [[Starting from an instance set]]
   + [[Starting from an assigner]]
+  + [[Navigating a reflexive association]]
+  + [[Navigating a generalization]]
 + Attribute access
   + [[Reading an attribute]]
   + [[Reading multiple attributes]]
