@@ -17,10 +17,11 @@
 ---
 ## Constants and literals
 + [Why they are problematic](https://github.com/modelint/scrall/wiki/Constants-and-literals)
-### Solution in Scrall for
+### Solution in Scrall
 + [Instance attribute creation values](https://github.com/modelint/scrall/wiki/Instance-attribute-creation-values)
 + [Boolean values](https://github.com/modelint/scrall/wiki/Boolean-values)
 + [Special values](https://github.com/modelint/scrall/wiki/Special-values)
++ [Enumerated values](https://github.com/modelint/scrall/wiki/Enumerated-values)
 ---
 
 
