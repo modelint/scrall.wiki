@@ -51,3 +51,22 @@ Now let’s say that we change the switch variable to a boolean scalar named **v
 valve open ? close -> : open -> my valve
 
 Either formulation works.
+
+### Subclass cases
+
+A superclass instance’s activity may behave differently depending on the associated subclass instance. The `?` symbol can be postfixed on a generalization relationship name to generate a case for each modeled subclass name on that relationship.
+
+You can then switch based on the subclass as shown:
+
+	R1? {
+	   .Fixed Wing Aircraft:  // must be a subclass name on R1
+	       // land on runway
+	   .Rotary Wing Aircraft:
+	       // land on helipad
+	}
+
+If no instance is specified, the local instance is assumed.  Otherwise, make the source instance explicit:
+
+	some aircraft/R1? {
+	   // subclass cases
+	}
