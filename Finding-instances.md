@@ -10,6 +10,6 @@ Let’s explore how to proceed from each possible origin.
 
 ### [Starting from a class](https://github.com/modelint/scrall/wiki/Starting-from-a-class)
 
-### [Starting from an instance set]()
+### [Starting from an instance set](https://github.com/modelint/scrall/wiki/Starting-from-an-instance-set)
 
 ### [Starting from an assigner]()
