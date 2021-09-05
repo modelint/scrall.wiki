@@ -1,5 +1,3 @@
-### Iteration
-
 It may be necessary to apply an action block successively to an ordered set of instances. A series of **Waypoints** may be serialized to logging domain. Here it may be important that **Waypoints** be serialized in the order they should be followed. Or in a signal IO domain it may be necessary to write a series of output values in a particular order.
 
 In both cases it is necessary to specify the instance order somehow and then to specify the actions to be repeated for each ordered instance.
