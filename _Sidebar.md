@@ -86,7 +86,7 @@
 + [[Iteration]]
 ### [[Domain interactions]]
 ### [[Time]]
-### [[Diagnostics]]
+### [[Assertions]]
 ### [[Style]]
 ### [[Bibliography]]
 
