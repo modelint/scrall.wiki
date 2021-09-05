@@ -4,4 +4,4 @@
 
 ### [Instance set output](https://github.com/modelint/scrall/wiki/Instance-set-output)
 
-### [Boolean output](https://github.com/modelint/scrall/wiki/Boolean-evaluation-output)
+### [Boolean evaluation output](https://github.com/modelint/scrall/wiki/Boolean-evaluation-output)
