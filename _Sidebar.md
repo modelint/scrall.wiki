@@ -1,7 +1,7 @@
 ### Introduction
 + [Scrall and Executable UML](https://github.com/modelint/scrall/wiki)
 + [Terminology](https://github.com/modelint/scrall/wiki/Terminology)
-+ [Guiding principles](https://github.com/modelint/scrall/wiki/Guiding-principles)
++ [[Guiding principles]]
 
 ### Model semantics
 + [Executable UML](https://github.com/modelint/scrall/wiki/Executable-UML-Semantics)
