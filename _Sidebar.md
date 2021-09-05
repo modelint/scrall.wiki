@@ -84,5 +84,6 @@
   + [[Sending a signal to an assigner state machine]]
 + [[Scrall has no for_each action]]
 + [[Iteration]]
+### [[Domain interactions]]
 
 
