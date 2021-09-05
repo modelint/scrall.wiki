@@ -33,6 +33,11 @@
 + [A conditional group of single line actions](https://github.com/modelint/scrall/wiki/A-conditional-group-of-single-line-actions)
 + [Comments](https://github.com/modelint/scrall/wiki/Comments)
 
+### Accessing the class model
+#### [Finding instances](https://github.com/modelint/scrall/wiki/Finding-instances)
+#### [Attribute access](https://github.com/modelint/scrall/wiki/Attribute-access)
+
+
 
 
 
