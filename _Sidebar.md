@@ -16,8 +16,8 @@
 + [[Scalar variable]]
 
 ### Constants and literals
-+ [[Why they are problematic]]
-+ [[Instance attribute creation values]]
++ [[Why they are problematic](https://github.com/modelint/scrall/wiki/Constants-and-literals)
++ [Instance attribute creation values]]
 + [[Boolean values]]
 + [[Special values]]
 + [[Enumerated values]]
