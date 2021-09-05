@@ -1,5 +1,5 @@
-### [Reading an attribute]()
+### [Reading an attribute](https://github.com/modelint/scrall/wiki/Reading-an-attribute)
 
-### [Reading multiple attributes]()
+### [Reading multiple attributes](https://github.com/modelint/scrall/wiki/Reading-multiple-attributes)
 
-### [Writing an attribute]()
+### [Writing an attribute](https://github.com/modelint/scrall/wiki/Writing-an-attribute)
