@@ -12,4 +12,4 @@ Let’s explore how to proceed from each possible origin.
 
 ### [Starting from an instance set](https://github.com/modelint/scrall/wiki/Starting-from-an-instance-set)
 
-### [Starting from an assigner]()
+### [Starting from an assigner](https://github.com/modelint/scrall/wiki/Starting-from-an-assigner)
