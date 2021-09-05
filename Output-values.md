@@ -14,7 +14,7 @@ On the class diagram, use the UML method signature style to define return values
 
 Name the table and preface name with `#` followed by a heading consisting of attribute name : data type pairs in parentheses:
 
-**Stimulus Occurrence.Match pattern( ext system, stimulus, param values ) : #( Name : Pattern Name )
+**Stimulus Occurrence.Match pattern( ext system, stimulus, param values ) : #( Name : Pattern Name )**
 
 This signature outputs a table of **Name** attributes typed **Pattern Name**
 
@@ -35,4 +35,3 @@ Or:
 **Behavior.All tasks(): ..Task**
 
 Outputs a set of zero, one or many **Task** instance references.
-** 
