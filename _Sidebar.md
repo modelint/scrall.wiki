@@ -37,7 +37,7 @@
   + [[Starting from a class]]
   + [[Starting from an instance set]]
   + [[Starting from an assigner]]
-+ [[[Attribute access]]]
++ [[Attribute access]]
   + [[Reading an attribute]]
   + [[Reading multiple attributes]]
   + [[Writing an attribute]]
