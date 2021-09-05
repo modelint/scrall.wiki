@@ -24,6 +24,14 @@
 + [Enumerated values](https://github.com/modelint/scrall/wiki/Enumerated-values)
 
 ### Structure of an activity
++ [Action block](https://github.com/modelint/scrall/wiki/Action-block)
++ [Statement](https://github.com/modelint/scrall/wiki/Statement)
++ [Single line action](https://github.com/modelint/scrall/wiki/Single-line-action)
++ [Multiple dependent actions on a single line](https://github.com/modelint/scrall/wiki/Multiple-dependent-actions-on-a-single-line)
++ [Multiple independent actions on a single line](https://github.com/modelint/scrall/wiki/Multiple-independent-actions-on-a-single-line)
++ [An action spread across multiple lines](https://github.com/modelint/scrall/wiki/An-action-spread-across-multiple-lines)
++ [A conditional group of single line actions](https://github.com/modelint/scrall/wiki/A-conditional-group-of-single-line-actions)
++ [Comments](https://github.com/modelint/scrall/wiki/Comments)
 
 
 
