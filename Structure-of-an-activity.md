@@ -2,18 +2,18 @@ To relate syntax to semantics, it is best to visualize an xUML activity as a dat
 
 We’ll dig a bit deeper to see how Scrall text elements correlate with graphical data flow diagram symbols.
 
-### [Action block]()
+### [Action block](https://github.com/modelint/scrall/wiki/Action-block)
 
-### [Statement]()
+### [Statement](https://github.com/modelint/scrall/wiki/Statement)
 
-### [Single line action]()
+### [Single line action](https://github.com/modelint/scrall/wiki/Single-line-action)
 
-### [Multiple dependent actions on a single line]()
+### [Multiple dependent actions on a single line](https://github.com/modelint/scrall/wiki/Multiple-dependent-actions-on-a-single-line)
 
-### [Multiple independent actions on a single line]()
+### [Multiple independent actions on a single line](https://github.com/modelint/scrall/wiki/Multiple-independent-actions-on-a-single-line)
 
-### [An action spread across multiple lines]()
+### [An action spread across multiple lines](https://github.com/modelint/scrall/wiki/An-action-spread-across-multiple-lines)
 
-### [A conditional group of single line actions]()
+### [A conditional group of single line actions](https://github.com/modelint/scrall/wiki/A-conditional-group-of-single-line-actions)
 
-### [Comments]()
+### [Comments](https://github.com/modelint/scrall/wiki/Comments)
