@@ -6,6 +6,6 @@ In this manner, a small set of fundamental building block actions can be combine
 
 ### [Attribute access](https://github.com/modelint/scrall/wiki/Attribute-access)
 
-### [Creation and deletion]()
+### [Creation and deletion](github.com/modelint/scrall/wiki/Creation-and-deletion)
 
-### [Subclass migration]()
+### [Subclass migration](github.com/modelint/scrall/wiki/Subclass-migration)
