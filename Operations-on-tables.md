@@ -13,3 +13,5 @@ Much of what you want to accomplish can be performed with instance sets, so you 
 ### [Set operations on tables](https://github.com/modelint/scrall/wiki/Set-operations-on-tables)
 
 ### [Set comparisons on tables](https://github.com/modelint/scrall/wiki/Set-comparisons-on-tables)
+
+### [Join](https://github.com/modelint/scrall/wiki/Join)
