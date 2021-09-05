@@ -9,4 +9,10 @@
 + [State model semantics](https://github.com/modelint/scrall/wiki/State-model-semantics)
 + [Action semantics](https://github.com/modelint/scrall/wiki/Action-semantics)
 ---
+## Variables
++ [Variables in a data flow diagram](https://github.com/modelint/scrall/wiki/Variables)
++ [Instance set variable](https://github.com/modelint/scrall/wiki/Instance-set-variables)
++ [Table variable](https://github.com/modelint/scrall/wiki/Table-variables)
++ [Scalar variable](https://github.com/modelint/scrall/wiki/Scalar-variables)
+---
 
