@@ -62,7 +62,7 @@
   + [[Set comparisons on tables]]
   + [[Join]]
   + [[Rename]]
-  + [[Extent]]
+  + [[Extend]]
   + [[Aggregation]]
   + [[Rank]]
   + [[Image]]
