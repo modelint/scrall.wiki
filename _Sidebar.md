@@ -34,6 +34,9 @@
 
 ### Accessing the class model
 + [Finding instances](https://github.com/modelint/scrall/wiki/Finding-instances)
+  + [Starting from a class](https://github.com/modelint/scrall/wiki/Starting-from-a-class)
+  + [Starting from an instance set](https://github.com/modelint/scrall/wiki/Starting-from-an-instance-set)
+  + [Starting from an assigner](https://github.com/modelint/scrall/wiki/Starting-from-an-assigner)
 + [Attribute access](https://github.com/modelint/scrall/wiki/Attribute-access)
 + [Creation and deletion](https://github.com/modelint/scrall/wiki/Creation-and-deletion)
   + [Synchronous creation](https://github.com/modelint/scrall/wiki/Synchronous-creation)
