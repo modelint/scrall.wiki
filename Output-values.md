@@ -26,7 +26,7 @@ Name the class and preface name with `.` or `..`
 
 For example:
 
-** Behavior.Next task() : .Task**
+**Behavior.Next task() : .Task**
 
 Outputs zero or one **Task** class instance references.
 
