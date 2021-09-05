@@ -1,4 +1,4 @@
-### [Signal(s) to an instance set]()
+### [Signal to each member of an instance set]()
 
 ### [Delayed signals]()
 
