@@ -36,6 +36,8 @@
 + [Finding instances](https://github.com/modelint/scrall/wiki/Finding-instances)
 + [Attribute access](https://github.com/modelint/scrall/wiki/Attribute-access)
 + [Creation and deletion](https://github.com/modelint/scrall/wiki/Creation-and-deletion)
+  + [Synchronous creation](https://github.com/modelint/scrall/wiki/Synchronous-creation)
+  + [Asynchronous creation](https://github.com/modelint/scrall/wiki/Asynchronous-creation)
 + [Subclass migration](https://github.com/modelint/scrall/wiki/Subclass-migration)
 
 
