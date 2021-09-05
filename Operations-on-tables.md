@@ -8,4 +8,4 @@ Much of what you want to accomplish can be performed with instance sets, so you 
 
 ### [Creating a table with a definition](https://github.com/modelint/scrall/wiki/Creating-a-table-with-a-definition)
 
-### [Converting back to a class](https://github.com/modelint/scrall/wiki/Converting-back-to-class)
+### [Converting a table into a class](https://github.com/modelint/scrall/wiki/Converting-a-table-into-class)
