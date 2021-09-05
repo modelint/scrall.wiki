@@ -8,7 +8,7 @@ We use the term “output” since it more accurately reflects our data flow thi
 
 On the class diagram, use the UML method signature style to define return values:
 
-** Computer area( length : Distance ) : Area
+**Computer area( length : Distance ) : Area**
 
 ### Output a table
 
