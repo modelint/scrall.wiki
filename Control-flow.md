@@ -7,3 +7,7 @@ Within a single activity, control defines an explicit order in which actions may
 Control is visualized in a data flow diagram as a dashed line that delivers either a sequence token or a diamond that splits out a true/false result. For our purposes, the dashed line is represented by setting and delivering a sequence token. The decision diamond is handled by either with an if-then-else construct or by setting one or more boolean scalar variables for later reference.
 
 ### [Execution order](https://github.com/modelint/scrall/wiki/Execution-order)
+
+### [Sequential execution)(https://github.com/modelint/scrall/wiki/Sequential-execution)
+
+### [Conditional execution(https://github.com/modelint/scrall/wiki/Conditional-execution)
