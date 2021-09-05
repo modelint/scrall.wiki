@@ -2,15 +2,15 @@ The image operation is best explained in C.J. Date’s book: Relational Theory f
 
 Borrowing with a few stylistic adjustments, here are C.J. Date’s case study tables for reference:
 
-![](cjdate%20tables.png)
+[[images/table-operations-30.png]]
 
 And here is the corresponding class diagram:
 
-![](cjdate%20class%20diagram.png)
+[[images/table-operations-40.png]]
 
 The image of Supplier number S4 in Shipment would be:
 
-![](cjdate%20image.png)
+[[images/table-operations-50.png]]
 
 Which is equivalent to:
 
