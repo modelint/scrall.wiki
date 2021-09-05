@@ -51,3 +51,4 @@
   + [[Association class creation]]
   + [[Generalization classes]]
 + [[Subclass migration]]
+### [[Operations on instance sets]]
