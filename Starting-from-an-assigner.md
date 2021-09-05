@@ -2,6 +2,6 @@ An assigner state machine is not the lifecycle of a class instance. It is instea
 
 It is convenient, however, to have an implicit origin from which to navigate to class instances.
 
-### [Starting from a single assigner]()
+### [Starting from a single assigner](https://github.com/modelint/scrall/wiki/Starting-from-a-single-assigner)
 
-### [Starting from a multiple assigner]()
+### [Starting from a multiple assigner](https://github.com/modelint/scrall/wiki/Starting-from-a-multiple-assigner)
