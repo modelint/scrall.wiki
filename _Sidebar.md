@@ -10,7 +10,7 @@
 + [[Action semantics]]
 
 ### Variables
-+ [[Variables in a data flow diagram]]
++ [Variables in a data flow diagram](https://github.com/modelint/scrall/wiki/Variables)
 + [[Instance set variable]]
 + [[Table variable]]
 + [[Scalar variable]]
