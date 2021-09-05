@@ -38,6 +38,9 @@
 + [Creation and deletion](https://github.com/modelint/scrall/wiki/Creation-and-deletion)
   + [Synchronous creation](https://github.com/modelint/scrall/wiki/Synchronous-creation)
   + [Asynchronous creation](https://github.com/modelint/scrall/wiki/Asynchronous-creation)
+  + [Instance deletion](https://github.com/modelint/scrall/wiki/Instance-deletion)
+  + [Association class creation](https://github.com/modelint/scrall/wiki/Association-class-creation)
+  + [Generalization classes](https://github.com/modelint/scrall/wiki/Generalization-classes)
 + [Subclass migration](https://github.com/modelint/scrall/wiki/Subclass-migration)
 
 
