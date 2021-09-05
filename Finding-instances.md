@@ -8,7 +8,7 @@ The approach you take depends on where your search starts. There are a handful o
 
 Let’s explore how to proceed from each possible origin.
 
-### [Starting from a class]()
+### [Starting from a class](https://github.com/modelint/scrall/wiki/Starting-from-a-class)
 
 ### [Starting from an instance set]()
 
