@@ -8,4 +8,4 @@ In this manner, a small set of fundamental building block actions can be combine
 
 ### [Creation and deletion](https://github.com/modelint/scrall/wiki/Creation-and-deletion)
 
-### [Subclass migration](github.com/modelint/scrall/wiki/Subclass-migration)
+### [Subclass migration](https://github.com/modelint/scrall/wiki/Subclass-migration)
