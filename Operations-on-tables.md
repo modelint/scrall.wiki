@@ -11,3 +11,5 @@ Much of what you want to accomplish can be performed with instance sets, so you 
 ### [Converting a table into a class](https://github.com/modelint/scrall/wiki/Converting-a-table-into-a-class)
 
 ### [Set operations on tables](https://github.com/modelint/scrall/wiki/Set-operations-on-tables)
+
+### [Set comparisons on tables](https://github.com/modelint/scrall/wiki/Set-comparisons-on-tables)
