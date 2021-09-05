@@ -1,4 +1,6 @@
-# Introduction to Scrall and xUML
+# Introduction
+
+## Scrall and Executable UML
 
 Scrall is an action language designed to fully leverage the powerful semantics of Executable UML (xUML). The semantics underlying most usages of UML have been loosely or tightly shaped by object oriented design and programming principles. xUML is distinct in that it is built primarily on mathematical foundations. These foundations are the relational model of data (sets, functions and predicate logic) for the class model, distributed networking theory for the state models and data/control flow semantics for activities.
 
