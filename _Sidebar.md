@@ -78,7 +78,7 @@
 + [[Execution order]]
 + [[Sequential execution]]
 + [[Conditional execution]]
-+ [[Signals]]
++ [[Sending signals]]
 + [[Scrall has no for_each action]]
 + [[Iteration]]
 
