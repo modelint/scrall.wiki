@@ -37,7 +37,7 @@ Each case uses a local attribute value **Calling up** or **Calling down** as a g
 
 If `'dir'` is not of type **Direction**, there will be a static error. Therefore, there is no need for a default or fall-through case.
 
-## Boolean case selection
+## Boolean cases
 
 Consider cases on an enumeration with only two possible outcomes:
 
