@@ -22,3 +22,9 @@
 | `:`      | projection    | rank delimiter
 | `;`      | table definition | row delimiter
 | `!=`, `==`, `<`, `>`, `<=`, `>=` | all | comparison
+| `<name>` | after action same line | set sequence token
+| `<name>` | before action same line | token enables action 
+| `<>`, `|<>|`, `<>|`, `|<>` | all | between inclusive/exclusive compare
+| `<`, `<_`, `_>`, `>` | between table values | set comparison
+| `//` | all | comment
+
