@@ -24,7 +24,7 @@
 | `!=`, `==`, `<`, `>`, `<=`, `>=` | all | comparison
 | `<name>` | after action same line | set sequence token
 | `<name>` | before action same line | token enables action 
-| `<>`, `|<>|`, `<>|`, `|<>` | all | between inclusive/exclusive compare
+| `<>`, `\|<>\|`, `<>\|`, `\|<>`     | all | between inclusive/exclusive compare
 | `<`, `<_`, `_>`, `>` | between table values | set comparison
 | `//` | all | comment
 | `&` | `&R<num>` | relate instances
