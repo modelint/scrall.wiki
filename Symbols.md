@@ -27,4 +27,12 @@
 | `<>`, `|<>|`, `<>|`, `|<>` | all | between inclusive/exclusive compare
 | `<`, `<_`, `_>`, `>` | between table values | set comparison
 | `//` | all | comment
+| `&` | `&R<num>` | relate instances
+| `&` | before assoc class | initialize assoc class attrs
+| `!&` | all | unrelate
+| `!`  | (!boolean scalar) | not
+| `!`  | scalar1!scalar2 = <predicate> | assign true and false
+| `;`  | all | separates actions and indicates no flow dependency between them on one line
+| `/`  | all | hop across relationship
+
 
