@@ -42,6 +42,28 @@
 | `#!!` | all | image operation (see c.j. date)
 | `^`, `+`, `-` | between table values | set operations
 | `#[ ]` | `#=` assignment | table constructor
+| `{ }` | all | action block
+| `( )` | rhs boolean assignment | boolean expression
+| `( )` | in computation | math precedence 
+| `( )` | after class name | restriction
+| `( )` | after data type | selector
+| `( )` | `.( )` | projection
+| `( )` | signal action, method, bridge | parameter list
+| `[]` | after class or table name | rename,extend expression
+| `.` | class.attribute, table.attribute | attribute access
+| `.` | .enumvalue | enumerated element value
+| `.` | type.operation | operation on a type
+| `::` | variable::data type | declare data type
+| `??` | before instance set or table variable | cardinality
+| `>>` |`[ a >> b ]` | rename attribute
+| `>>` |[ `>>c.(formula)` ] | extend table
+| `>>` | migration | migrate instance
+| `+` | `+<attr><exp>` in projection | extend operator
+| `=>>` | in non-state activity | return value
+| `?` | after boolean expr | if-then
+| `?` | after enum value | switch
+| `?` | suffix in output expression | output boolean value
+| `>>>` | assertion
 
 
 
