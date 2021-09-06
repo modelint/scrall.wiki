@@ -34,5 +34,14 @@
 | `!`  | scalar1!scalar2 = <predicate> | assign true and false
 | `;`  | all | separates actions and indicates no flow dependency between them on one line
 | `/`  | all | hop across relationship
+| `^+`, `^-` | before item in restriction | greatest, least
+| `^+`, `^-` | after `:` in projection | rank ascending, descending
+| `^>`, `<^`, `_>`, `<_` | all | next greater, next lesser
+| `^`, `+`, `*`, `- --` | all | set operation on table value
+| `+=`, `-=` | all | combine assignment
+| `#!!` | all | image operation (see c.j. date)
+| `^`, `+`, `-` | between table values | set operations
+| `#[ ]` | `#=` assignment | table constructor
+
 
 
