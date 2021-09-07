@@ -30,6 +30,6 @@ It’s a simple language. If a chicken can scrawl, so can you!
 ### Status of Scrall as a Language
 Until now, the work on Scrall has been focused on developing a consistent and lean concept for expression, making the language practical for reading and writing and ensuring that the xUML semantics are fully supported.
 
-The next step, in progress as of this 1.0 publication, is to specify a formal EBNF grammar. This effort will no doubt lead to a number of syntax adjustments as points of potential ambiguity are uncovered.
+The next step, in progress as of this 1.0 publication, is to specify a formal PEG grammar. This effort will no doubt lead to a number of syntax adjustments as points of potential ambiguity are uncovered.
 
 That said, we encourage you to begin using Scrall as a pseudocode for writing xUML activities. Feel free to report your progress or any issues you encounter. You can use Scrall in the comments of your action language to clarify what you are trying to accomplish. We took this approach in our book Models to Code. You should be able to accomplish in just a few lines what may require numerous awkward lines in first generation xUML action languages. Hopefully, thinking in the set, relational and concurrency terms of Scrall will make it easier solve problems and build more powerful models.
