@@ -1,4 +1,4 @@
-The following text is excerpted (and modified) from the book [Models to Code]:
+The following text is excerpted (and modified) from the book [Models to Code](https://modelstocode.com:
 
 ### Platform independent sequencing
 
