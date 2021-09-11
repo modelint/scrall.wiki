@@ -19,13 +19,3 @@ The class model specifies various constraints on relationships that must be resp
 A referential attribute, in particular, must always hold a legal value. This means that you cannot create an instance with referential attributes if the referenced instance does not yet exist. It also means that you cannot delete an instance currently referenced by one or more referential attributes.
 
 Say, for example, that you have a 1:1 association between classes **A** and **B** where **A** holds a reference to **B**. You must delete the **A** instance first and then the **B** instance immediately after and not in the reverse order. This ensures that you never orphan any referential attributes.
-
-### [Synchronous creation](https://github.com/modelint/scrall/wiki/Synchronous-creation)
-
-### [Asynchronous creation](https://github.com/modelint/scrall/wiki/Asynchronous-creation)
-
-### [Instance deletion](https://github.com/modelint/scrall/wiki/Instance-deletion)
-
-### [Association class creation](https://github.com/modelint/scrall/wiki/Association-class-creation)
-
-### [Generalization classes](https://github.com/modelint/scrall/wiki/Generalization-classes)
