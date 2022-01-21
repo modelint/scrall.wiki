@@ -33,7 +33,7 @@ Chatty keywords that you must read and type repeatedly (such as OAL’s `select 
 With OAL, keywords, model element names and the variable are mixed together.
 
 	// Scrall
-	high aircraft = Aircraft(Altitude > ceiling)
+	high aircraft ..= Aircraft(Altitude > ceiling)
 
 In the Scrall example there are no keywords at all. The text is devoted to user specified names.
 
