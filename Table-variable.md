@@ -124,10 +124,10 @@ In the above example, the table on the RHS will be empty if there are no instanc
 
 Instead, do this:
 
-	highest aircraft #= #Aircraft(1, ^+Altitude)
+	highest aircraft #= Aircraft(1, ^+Altitude)
 	highest aircraft ? highest alt speed = highest aircraft.Speed : no aircraft -> me
 
-Here we first construct a table with one or zero rows to represent the highest aircraft. Then, if one exists, we extract the speed value. Otherwise, a signal is sent to the local instance.
+Here we first construct a table with one or zero rows to represent the highest aircraft. Then, if one exists, we extract the speed value. Otherwise, a signal is sent to the local instance.``
 
 This is just one way to handle the situation, but you must ensure that any scalar extraction is taken from a single row table projected on a single attribute.
 
