@@ -118,13 +118,13 @@ But you don’t need to do the conversion since an empty instance set is also in
 ### Single attribute scalar conversion
 You may want to convert the result of a table operation into a single scalar. You have to be careful to ensure that the cardinality of your table is one. A zero tuple or many tuple table will cause a scalar assignment to fail.
 
-	highest alt speed = #Aircraft(1, +^Altitude).Speed // ERROR
+	highest alt speed = #Aircraft(1, ^+Altitude).Speed // ERROR
 
 In the above example, the table on the RHS will be empty if there are no instances of Aircraft and the assignment will fail.
 
 Instead, do this:
 
-	highest aircraft #= #Aircraft(1, +^Altitude)
+	highest aircraft #= #Aircraft(1, ^+Altitude)
 	highest aircraft ? highest alt speed = highest aircraft.Speed : no aircraft -> me
 
 Here we first construct a table with one or zero rows to represent the highest aircraft. Then, if one exists, we extract the speed value. Otherwise, a signal is sent to the local instance.
