@@ -33,6 +33,8 @@ Recasting the `Shaft` example as asynchronous creation, it could look like this:
 
 	Create -> *Shaft() &R4 *Cabin(), &R6 mybank
 
+#### Creating  multiple instances
+
 To create multiple instances, use square brackets after the signal name and signature. A positive integer greater than zero indicates the number of signals to generate and, hence, instances to create:
 
     New folder( notify user: true ) *> Folder( Color: .red ) &R1 parent folder
