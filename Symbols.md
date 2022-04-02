@@ -39,6 +39,7 @@
 | `^>`, `<^`, `_>`, `<_` | all | next greater, next lesser
 | `^`, `+`, `*`, `- --` | all | set operation on table value
 | `+=`, `-=` | all | combine assignment
+| `##` | join
 | `#!!` | all | image operation (see c.j. date)
 | `^`, `+`, `-` | between table values | set operations
 | `#[ ]` | `#=` assignment | table constructor
