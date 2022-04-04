@@ -78,6 +78,7 @@
 + [[Execution order]]
 + [[Sequential execution]]
 + [[Conditional execution]]
+  + [[Guards]]
 + Signals
   + [[Signal to each member of an instance set]]
   + [[Sending a delayed signal]]
