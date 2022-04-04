@@ -79,6 +79,7 @@
 + [[Sequential execution]]
 + [[Conditional execution]]
   + [[Guards]]
+  + [[Case switching]]
 + Signals
   + [[Signal to each member of an instance set]]
   + [[Sending a delayed signal]]
