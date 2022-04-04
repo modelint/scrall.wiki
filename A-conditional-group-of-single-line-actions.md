@@ -1,6 +1,6 @@
-In the example below, the first line consists of single decision action. On a data flow diagram this would just be a bubble outputting mutually exclusive control flows. In Scrall, a variable is set and tested. An empty instance set variable evaluates as false, a table variable with zero rows/tuples evaluates as false, a false boolean variable will, of course, evaluate as false. A scalar type, on the other hand, must be explicitly tested to evaluate as false since its structure is opaque to our relational world.
+In the example below, the line with the `?` consists of single decision action. On a data flow diagram this would just be a bubble outputting mutually exclusive control flows. In Scrall, a variable is set and tested. An empty instance set variable evaluates as false, a table variable with zero rows/tuples evaluates as false, a false boolean variable will, of course, evaluate as false. A scalar type, on the other hand, must be explicitly tested to evaluate as false since its structure is opaque to our relational world.
 
-Below, an expression is evaluated to decide which block of actions to execute. The second action block is enclosed in `{}` brackets and spread across multiple lines.
+Below that first decision action, an expression is evaluated to decide which block of actions to execute. The second action block is enclosed in `{}` brackets and spread across multiple lines.
 
 	cabin in shaft .= /R2/Cabin
 	xfer .= cabin in shaft/R53/Transfer
