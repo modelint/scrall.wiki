@@ -28,6 +28,12 @@ The `1` cardinality symbol ensures that no more than one instance reference is p
 
 If a class has no instances, the empty set is returned regardless of requested cardinality.
 
+Any positive integer value greater than or equal to zero may be specified as a cardinality. Note that the `1` and `*` values are keywords since they are the primary use cases. In rare circumstances, it may be desirable to supply a value using a scalar variable. Here we select a specific quantity of instances.
+
+    aircraft group ..= Aircraft( group qty )
+
+The cardinality of the result in the above example will be equal to or less than the supplied cardinality.
+
 ### Using selection criteria
 
 Criteria can be specified to filter the instance population of a class and return the corresponding instance references.
