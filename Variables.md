@@ -45,9 +45,3 @@ So if you are defining an activity on the **Aircraft** class, you cannot define 
 There is no concept, in Scrall, of an uninitialized, undeclared or empty variable. These are implementation concepts tainted with the mechanics of memory management. In the world of sets, a thing either exists or it doesn’t!
 
 There are no “null values” in Scrall. By definition, null is not a value anyway. Empty sets, however, are values and may be used with table and instance set variables.
-
-### [Instance set variables](https://github.com/modelint/scrall/wiki/Instance-set-variables)
-
-### [Table variables](https://github.com/modelint/scrall/wiki/Table-variables)
-
-### [Scalar variables](https://github.com/modelint/scrall/wiki/Scalar-variables)
