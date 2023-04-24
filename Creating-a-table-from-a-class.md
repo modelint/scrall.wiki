@@ -42,18 +42,18 @@ So we can see that the `-` symbol excludes an attribute from a projection. Also 
 
 You can also produce some weird tables that are set-theory correct and often useful for true/false decisions:
 
-	Aircraft(*).(0) // No attributes, zero or one row
+	Aircraft(*).() // No attributes, zero or one row
 	// True if one row, false if zero rows
 	
-	Aircraft(0).(0) // No attributes, zero rows
+	Aircraft().() // No attributes, zero rows
 	// False
 	
-	Aircraft(0).(*) // All attributes, zero rows
+	Aircraft().(*) // All attributes, zero rows
 	// False
 
 To get a sense of how these might be useful, consider some examples:
 
-	speeds above ceiling #= Aircraft(Airspeed > ceiling).(0)
+	speeds above ceiling #= Aircraft(Airspeed > ceiling).()
 	// returns table with zero attributes and zero or one row
 	speeds above ceiling?
 	    Speeds above ceiling -> : No speeds above ceiling -> me
