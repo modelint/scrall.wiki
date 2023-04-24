@@ -7,7 +7,7 @@ The selection format for table values is:
 Here are some examples:
 
 	t1 #= Aircraft.(Altitude, Speed)  // creates a table
-	t2 #= Aircraft(1, +^Altitude).(Altitude, Speed) // One row max table with max Altitude
+	t2 #= Aircraft(1, ^+Altitude).(Altitude, Speed) // One row max table with max Altitude
 	t3 #= Aircraft(Tail Number: in.ID ) // One row max table with all attributes of Aircraft
 	rowqty = ??t3  // Number of rows in t1
 
