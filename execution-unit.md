@@ -1,6 +1,8 @@
 Here is an illustration of the top level of the Scrall grammar in which we break down a model Activity into its primary units of execution such as execution units, statements, blocks, sequence tokens and so forth.
 
-A populated Activity in the metamodel is probably best visualized as a flat data flow diagram. That said, the textual specification of the components of an Activity in just about any action language make use of indenting, blocks, etc. and lend themselves to hierarchical patterns.
+A populated Activity in the metamodel is probably best visualized as a flat data flow diagram. That said, the textual specification of the components of Activity content in just about any action language rely on some degree of indentation and nesting. The one dimentional nature of text inevitably leads us to hierarchical patterns.
+
+Un-nesting, then, is an ongoing theme as we sift through our parsed action language to populate the corresponding metamodel elements.
 
 
 An _activity_ corresponds to the metamodel definition of a state, 
