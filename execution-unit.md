@@ -8,6 +8,7 @@ Here is the top level of our parse tree:
 
 [[images/grammar/xunit-10.png]]
 
+### activity
 
 An _activity_ corresponds to the metamodel definition of a state, 
 method, or synchronous (external entity) operation Activity.
