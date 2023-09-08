@@ -22,4 +22,6 @@ An _execution_unit_ is a set of Scrall statements followed by an optional output
 
 ### statement_set
 
-An _statement_set_ represents a bundle of computation that can execute either immediately (upon activity invocation) or when certain conditions are met. 
+An _statement_set_ represents a bundle of computation that can execute either immediately (upon activity invocation) or when certain conditions are met. There are two kinds of statement_sets.
+
+### An _isolated_block_
