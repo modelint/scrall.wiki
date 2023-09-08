@@ -11,7 +11,7 @@ Here is the top level of our parse tree with Leon's peg grammar graphical notati
 ### activity
 
 An _activity_ corresponds to the metamodel definition of a state, 
-method, or synchronous (external entity) operation Activity.
+method, or synchronous (external entity) operation Activity. It may be empty, as is sometimes the case when you define a State where an instance simply waits, or it may consist of multiple execution_units, each corresponding to a set of computations. We use the term 'computation' to refer loosely to any processing that occurs in an Activity. Non-state Activities may return a value such a Method or a Synchronous Operation on an External Entity. If so, an output_flow may be specified which itself may define some computation in order to produce the value.
 
 _Throughout this discussion we will be using a mix of Scrall grammar and metamodel terms. All Metamodel concepts that have been formalized as metamodel classes such as Activity, State, Method, etc will be in initial caps as they are throughout the metamodel documentation. Scrall language elements such as activity, execution_unit, scalar_expression and such will always be in lowercase. Just because two names are the same such as activity and Activity, don't assume they mean exactly the same thing. When in doubt, consult the relevant poritions of the [metamodel wiki](https://github.com/modelint/shlaer-mellor-metamodel/wiki) and the [scrall grammar](https://github.com/modelint/scrall/blob/main/src/scrall/parse/scrall.peg) itself._
 
