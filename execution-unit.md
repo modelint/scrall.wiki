@@ -13,6 +13,8 @@ Here is the top level of our parse tree:
 An _activity_ corresponds to the metamodel definition of a state, 
 method, or synchronous (external entity) operation Activity.
 
+_Throughout this discussion we will be using a mix of Scrall grammar and metamodel terms. All Metamodel concepts that have been formalized as metamodel classes such as Activity, State, Method, etc will be in initial caps as they are throughout the metamodel. Scrall language elements such as activity, execution_unit, scalar_expression and such will always be in lowercase._
+
 ### execution_unit
 
 An _execution unit_ represents a set of Actions that are all enabled by the same set of Sequence Flows, if any.
