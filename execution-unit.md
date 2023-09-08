@@ -4,7 +4,7 @@ A populated Activity in the metamodel is probably best visualized as a flat data
 
 Un-nesting, then, is a pervasive theme as we sift through our parsed action language to populate the corresponding metamodel elements.
 
-Here is the top level of our parse tree:
+Here is the top level of our parse tree with Leon's peg grammar graphical notation annotated:
 
 [[images/grammar/xunit-10.png]]
 
