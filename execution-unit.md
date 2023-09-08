@@ -17,6 +17,7 @@ _Throughout this discussion we will be using a mix of Scrall grammar and metamod
 
 ### execution_unit
 
+An _execution_unit_ is a set of Scrall statements followed by an optional output_token. A token represents some named condition that we consider to be enabled when the set of statements has completed execution. Certain sets of statements may require that one or more input_tokens be enabled prior to executing.
 
 
 ### statement_set
