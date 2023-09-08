@@ -28,4 +28,6 @@ An _statement_set_ represents a bundle of computation that can execute either im
 
 A _block_ is a set of statements enclosed in {} brackets. Any block may optionally be followed by a single output_token to indicate a condition that is set when all of the statements inside the block that were executable, given whatever conditional logic applies inside that block (decisions, switches, etc). This completion condition is defined by an _output_token_.
 
-### An _isolated_block_ is a set of statements enclosed in {} brackets that may 
+### isolated_statement_set
+
+An _isolated_block_ is a set of statements enclosed in {} brackets that may 
