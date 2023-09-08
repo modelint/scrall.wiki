@@ -30,4 +30,4 @@ A _block_ is a set of statements enclosed in {} brackets. Any block may optional
 
 ### isolated_statement_set
 
-An _isolated_block_ is a set of statements enclosed in {} brackets that may 
+An _isolated_statement_set_ is either a single statement or a block of execution_units.
