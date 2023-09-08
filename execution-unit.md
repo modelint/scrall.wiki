@@ -2,7 +2,7 @@ Here is an illustration of the top level of the Scrall grammar in which we break
 
 A populated Activity in the metamodel is probably best visualized as a flat data flow diagram. That said, the textual specification of the components of Activity content in just about any action language rely on some degree of indentation and nesting. The one dimentional nature of text inevitably leads us to hierarchical patterns.
 
-Un-nesting, then, is an pervasive theme as we sift through our parsed action language to populate the corresponding metamodel elements.
+Un-nesting, then, is a pervasive theme as we sift through our parsed action language to populate the corresponding metamodel elements.
 
 Here is the top level of our parse tree:
 
