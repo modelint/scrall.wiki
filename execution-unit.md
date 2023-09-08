@@ -17,4 +17,8 @@ _Throughout this discussion we will be using a mix of Scrall grammar and metamod
 
 ### execution_unit
 
-An _execution unit_ represents a set of Actions that are all enabled by the same set of Sequence Flows, if any.
+
+
+### statement_set
+
+An _statement_set_ represents a bundle of computation that can execute either immediately (upon activity invocation) or when certain conditions are met. 
