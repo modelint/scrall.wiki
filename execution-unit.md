@@ -28,10 +28,14 @@ An _statement_set_ represents a bundle of computation that can execute either im
 
 A _block_ is a set of statements enclosed in {} brackets. Any block may optionally be followed by a single output_token to indicate a condition that is set when all of the statements inside the block that were executable, given whatever conditional logic applies inside that block (decisions, switches, etc). This completion condition is defined by an _output_token_.
 
-### isolated_statement_set
+### sequenced_statement_set
 
-An _isolated_statement_set_ is either a single statement or a block of execution_units. Either of these terms may be preceded by input_tokens and thus represent processing dependent on a set of Sequence Flows. We will populate a Sequence Flow input for each input_token to each Action populated by the isolated_statemeent_set that has no dependence on any Data Flow.
+An _sequenced_statement_set_ is either a single statement or a block of execution_units. Either of these terms may be preceded by input_tokens and thus represent processing dependent on a set of Sequence Flows. We will populate a Sequence Flow input for each input_token to each Action populated by the isolated_statemeent_set that has no dependence on any Data Flow.
 
 ### statement
 
 A Scrall statement is one of several pre-defined patterns that populate a set of Actions and Flows within an Activity. Each such pattern is defined in the statement breakdown.
+
+### component_block
+
+Certain statements define internal blocks as part of their pattern. A decision statement, for example, specifies a true and an optional false result 
