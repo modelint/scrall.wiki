@@ -96,7 +96,7 @@
 
 ---
 
-### [[Grammar]]
+### [[Grammar and parsing notes]]
 #### [[Top level organization of execution]]
 #### [[Parsing sequenced statement sets]]
 
