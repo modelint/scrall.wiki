@@ -19,10 +19,13 @@ _Throughout this discussion we will be using a mix of Scrall grammar and metamod
 
 An _execution\_unit_ is a set of Scrall statements followed by an optional output\_token. A token represents some named condition that we consider to be enabled when the set of statements has completed execution. Certain sets of statements may require that one or more input\_tokens be enabled prior to executing.
 
-
 ### statement\_set
 
 An _statement\_set_ represents a bundle of computation that can execute either immediately (upon activity invocation) or when certain conditions are met. There are two kinds of statement\_sets.
+
+### statement
+
+A Scrall statement is one of several pre-defined patterns that populate a set of Actions and Flows within an Activity. Each such pattern is defined in the statement breakdown.
 
 ### block
 
@@ -31,10 +34,6 @@ A _block_ is a set of statements enclosed in {} brackets. Any block may optional
 ### sequenced\_statement\_set
 
 An _sequenced_statement_set_ is either a single statement or a block of execution\_units. Either of these terms may be preceded by input\_tokens and thus represent processing dependent on a set of Sequence Flows. We will populate a Sequence Flow input for each input\_token to each Action populated by the sequenced\_statement\_set that has no dependence on any Data Flow.
-
-### statement
-
-A Scrall statement is one of several pre-defined patterns that populate a set of Actions and Flows within an Activity. Each such pattern is defined in the statement breakdown.
 
 ### component\_statement\_set
 
