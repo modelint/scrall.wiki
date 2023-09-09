@@ -30,4 +30,8 @@ A _block_ is a set of statements enclosed in {} brackets. Any block may optional
 
 ### isolated_statement_set
 
-An _isolated_statement_set_ is either a single statement or a block of execution_units. Either of these terms may be preceded by input_tokens and thus represent processing dependent on a set of Sequence Flows. We will populate a Sequence Flow input for each input_token to each Action populated by the isolated_statemeent_set that has no dependence on any Data Flow. 
+An _isolated_statement_set_ is either a single statement or a block of execution_units. Either of these terms may be preceded by input_tokens and thus represent processing dependent on a set of Sequence Flows. We will populate a Sequence Flow input for each input_token to each Action populated by the isolated_statemeent_set that has no dependence on any Data Flow.
+
+### statement
+
+A Scrall statement is one of several pre-defined patterns that populate a set of Actions and Flows within an Activity. Each such pattern is defined in the statement breakdown.
