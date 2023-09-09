@@ -97,5 +97,5 @@
 ---
 
 ### [[Grammar]]
-#### [[Top level of execution organization]]
+#### [[Top level organization of execution]]
 
