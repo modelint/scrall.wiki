@@ -30,4 +30,4 @@ A _block_ is a set of statements enclosed in {} brackets. Any block may optional
 
 ### isolated_statement_set
 
-An _isolated_statement_set_ is either a single statement or a block of execution_units.
+An _isolated_statement_set_ is either a single statement or a block of execution_units. Either of these terms may be preceded by input_tokens and thus represent processing dependent on a set of Sequence Flows. In the case of a block, we will populate a Sequence Flow input for each input_token to each Action in the block that has no dependence on any Data Flow. 
