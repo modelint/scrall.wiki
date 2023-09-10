@@ -14,7 +14,11 @@ In terms of the metamodel, what this really means is that each terminal action o
 
 Here is a Scrall scalar\_assignment statement that invokes a method on the local instance with a single input parameter and is followed by an output\_token:
 
+[[images/grammar/xunit-20.png]]
+
 This statement will be populated as two Actions with their specified Flows and specification inputs. The terminal action will output a Sequence Flow labeled by the name in the output\_token.
+
+[[images/grammar/xunit-30.png]]
 
 A terminal Action is any Action populated from a statement that does not output any Data Flow.
 
