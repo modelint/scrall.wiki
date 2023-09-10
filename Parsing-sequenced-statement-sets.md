@@ -12,7 +12,7 @@ Let’s start with the input and say that we have some input token named `1` ind
 
 In terms of the metamodel, what this really means is that each terminal action of each statement in the statement\_set is the source of a Sequence Flow. If there is more than one Sequence Flow we flow them all through a Gate which outputs a single Sequence Flow to indicate that all of the Gate inputs have been enabled.
 
-Here is a Scrall scalar\_assignment statement that invokes a method on the local instance with a single input parameter and is followed by an output\_token:
+Here is a Scrall scalar\_assignment statement that invokes a method on the local instance followed by an output\_token:
 
 [[images/grammar/xunit-20.png]]
 
