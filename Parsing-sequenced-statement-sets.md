@@ -30,6 +30,6 @@ Two methods must be invoked on the local instance (in no particular order) befor
 
 [[images/grammar/xunit-50.png]]
 
-Each terminal Action in the first block emits an unlabled Sequence Flow. These each feed into a Gate whose sole purpose is to emit the labeled Sequence Flow when each of the input Sequence Flows has been enabled.
+Each terminal Action in the first block emits an unlabled Sequence Flow. These each feed into a Gate whose sole purpose is to emit the labeled Sequence Flow when each of the input Sequence Flows has been enabled. Note that a Flow has one source and one or more targets. So the output Sequence Flow is a single Flow even though it is fed to multiple Actions.
 
 
