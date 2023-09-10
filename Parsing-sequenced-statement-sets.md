@@ -22,3 +22,14 @@ This statement will be populated as two Actions with their specified Flows and s
 
 A terminal Action is any Action populated from a statement that does not output any Data Flow.
 
+Now consider a block of statements that must complete before another block may proceed.
+
+[[images/grammar/xunit-40.png]]
+
+Two methods must be invoked on the local instance (in no particular order) before another two local methods, also not ordered, are allowed to execute.
+
+[[images/grammar/xunit-50.png]]
+
+Each terminal Action in the first block emits an unlabled Sequence Flow. These each feed into a Gate whose sole purpose is to emit the labeled Sequence Flow when each of the input Sequence Flows has been enabled.
+
+
