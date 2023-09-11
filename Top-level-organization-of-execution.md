@@ -17,11 +17,37 @@ _Throughout this discussion we will be using a mix of Scrall grammar and metamod
 
 ### execution\_unit
 
-An _execution\_unit_ is a set of Scrall statements followed by an optional output\_token. A token represents some named condition that we consider to be enabled when the set of statements has completed execution. Certain sets of statements may require that one or more input\_tokens be enabled prior to executing.
+An _execution\_unit_ is either an output\_flow or a set of Scrall statements followed by an optional sequence\_token.
+
+### output\_flow
+
+As the name suggests, an output\_flow flows a value out of a Method or Synchronous Operation Activity. Only these Activities can yield a value during execution. You can think of it like a programming language return statement. A State Activity cannot contain an output\_flow, but this is not a rule enforced by the parser. We do enforce it in the course of model population, however.
+
+The output value is determined by a scalar\_expr which is a bit of misnomer as it can output a single Scalar, Table, or Instance Flow. A better name for it might simply be ‘expr’ which we can consider later.
 
 ### statement\_set
 
 An _statement\_set_ represents a bundle of computation that can execute either immediately (upon activity invocation) or when certain conditions are met. There are two kinds of statement\_sets.
+
+### sequenced\_statement\_set
+
+An _sequenced_statement_set_ is either a single statement or a block of execution\_units. Either of these terms may be preceded by sequence\_tokens and thus represent processing dependent on a set of Sequence Flows.
+
+For each sequence\_token, if any, we will populate a Sequence Flow input to certain Actions populated from each statement. Only those Actions that are not dependent on any Data Flow will receive a Sequence Flow input as these are what we consider to be initial Actions. That is, Actions that kick off a flow of computation.
+
+### sequence\_token
+
+A sequence\_token represents some named condition that we consider to be enabled when the set of statements has completed execution.
+
+A single sequence\_token that follows a statement\_set is enabled when all of those statements complete execution.
+
+A set of sequence\_tokens preceding a set of statements in a sequenced\_statement\_set establish an enabling condition. Each of these sequence\_tokens must be enabled before the sequenced\_statement\_set may begin execution.
+
+### component\_statement\_set
+
+Certain statements define internal blocks as part of their pattern. A decision statement, for example, specifies a true and an optional false result. Here the statement or block of statements is enabled by some condition defined in the statement type such as if true / if false as opposed to input tokens which are meaningless in this context. Consequently, enabling sequence tokens are not relevant (or permitted) in front of a component\_statement\_set.
+
+That said, either type of statement\_set may enable a single sequence\_token.
 
 ### statement
 
@@ -29,17 +55,8 @@ A Scrall statement is one of several pre-defined patterns that populate a set of
 
 ### block
 
-A _block_ is a set of statements enclosed in {} brackets. Any block may optionally be followed by a single output\_token to indicate a condition that is set when all of the statements inside the block that were executable, given whatever conditional logic applies inside that block (decisions, switches, etc). This completion condition is defined by an _output\_token_.
+A _block_ is a set of statements enclosed in {} brackets. Any block may optionally be followed by a single sequence\_token to indicate a condition that is set when all of the statements inside the block that were executable, given whatever conditional logic applies inside that block (decisions, switches, etc).
 
-### sequenced\_statement\_set
-
-An _sequenced_statement_set_ is either a single statement or a block of execution\_units. Either of these terms may be preceded by input\_tokens and thus represent processing dependent on a set of Sequence Flows. We will populate a Sequence Flow input for each input\_token to each Action populated by the sequenced\_statement\_set that has no dependence on any Data Flow.
-
-### component\_statement\_set
-
-Certain statements define internal blocks as part of their pattern. A decision statement, for example, specifies a true and an optional false result. Here the statement or block of statements is enabled by some condition defined in the statement type such as if true / if false as opposed to input tokens which are meaningless in this context.
-
-That said, any statement\_set may enable an outgoing Sequence Flow by means of an output\_token
 
 [1]:	https://github.com/modelint/shlaer-mellor-metamodel/wiki
 [2]:	https://github.com/modelint/scrall/blob/main/src/scrall/parse/scrall.peg
