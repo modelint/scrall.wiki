@@ -35,6 +35,8 @@ An _sequenced_statement_set_ is either a single statement or a block of executio
 
 For each sequence\_token, if any, we will populate a Sequence Flow input to certain Actions populated from each statement. Only those Actions that are not dependent on any Data Flow will receive a Sequence Flow input as these are what we consider to be initial Actions. That is, Actions that kick off a flow of computation.
 
+There are some illustrations of this process in the next section named [[Parsing-sequenced-statement-sets]].
+
 ### sequence\_token
 
 A sequence\_token represents some named condition that we consider to be enabled when the set of statements has completed execution.
