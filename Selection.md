@@ -1,0 +1,1 @@
+A selection specifies a [Restriction Condition](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Restriction-Condition)
