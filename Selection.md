@@ -8,4 +8,6 @@ Here is the grammar:
 
 #### Cardinality
 
-CARD indicates whether 1 or many 
+CARD indicates whether one or many instances will be selected. Many means that all instances satisfying the selection criteria will be selected. One will just pick at most one arbitrary instance from among the qualifying instances.
+
+NOTE: Considering allowing a name as well so that any number could be specified. That way you could get the top 3 or top 10 or whatever.
