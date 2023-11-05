@@ -10,7 +10,7 @@ A [[new_instance]] yields a reference to the newly created instance as output.
 
 These kinds of components may initiate a multicomponent instance set
 
-* [[operation]]
+* [[operation]] : Invokes a [Method](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Method), [Operation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Operation), or type operation.
 * [[prefix_name]]
 * [[path]]
 
