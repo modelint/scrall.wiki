@@ -5,3 +5,7 @@ Here is an example selection statement
 Here is the grammar:
 
 [[images/grammar/selection-10.png]]
+
+#### Cardinality
+
+CARD indicates whether 1 or many 
