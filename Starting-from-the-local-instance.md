@@ -4,7 +4,7 @@ An instance of **Flot**, for example, can access its **Flot Specification** acro
 
 	my Spec .= /is specified by/Flot Specification
 
-The relationship phrase, name or both can be used to unambiguously specify the navigation. For non-reflexive associations, the final path element should be the class name of the target instance set.
+The relationship phrase, name or both can be used to unambiguously specify the navigation. For non-reflexive associations, the final path element must be the class name of the target instance set.
 
 	my Spec .= /R4/Flot Specification
 
