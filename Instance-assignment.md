@@ -5,4 +5,4 @@ The *instance assignment* statement triggers a chain of actions that outputs a s
 In most cases the flow output will just be a name corresponding to a metmodel labeled [Instance Flow](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Flow).
 
 
-<insert example where type must be declared explicitly>
+<<insert example where type must be declared explicitly>>
