@@ -8,10 +8,10 @@ Going the other direction, from a superclass instance downward, we need to ascer
 	    .Top Bank Level:
 	        // If this is a top level and down is requested, clear the down request
 	        // set/unset are type specific operators defined on the Boolean type
-	        (in.dir == .down)? /R38/Top Bank Level.Calling down.unset
+	        (^dir == .down)? /R38/Top Bank Level.Calling down.unset
 	    .Bottom Bank Level:
 	        // If this is a bottom level and up is requested, clear the up request
-	        (in.dir == .up)? /R38/Bottom Bank Level.Calling up.unset
+	        (^dir == .up)? /R38/Bottom Bank Level.Calling up.unset
 	    .Middle Bank Level:
 	        in.dir? {
 	            // If this is a middle level and up is requested, clear up
