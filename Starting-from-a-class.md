@@ -12,15 +12,11 @@ There are two cardinality symbols, `1` and `*` to select either one or all insta
 
 	Airport(*)  // get all instances of the Airport class
 
-You can assign the selected instance references to an instance set variable like so:
+You can assign the selected instance references to a labeled instance flow like so:
 
-	airports ..= Airport(*) // all instances assigned
+	airports ..= Airport(*) // all instances assigned to the airports flow
 
-But you don’t have to assign the instance set to a variable. You might, for example, nest the selection inside some expression that expects a set of input instance references.
-
-Since the “select all” case is quite common, it is assumed by default. So if you don’t specify any cardinality, you get everything. So this also works:
-
-	airports ..= Airport // all instances assigned
+But you don’t have to assign the instance set to a labeled flow. You might, for example, nest the selection inside some expression that expects a set of input instance references.
 
 The `1` cardinality symbol ensures that no more than one instance reference is produced. If no criteria is supplied, an arbitrary instance is selected or zero instances are returned if there are no instances in the class. Here we select an arbitrary instance:
 
@@ -41,6 +37,8 @@ Criteria can be specified to filter the instance population of a class and retur
 	airports in my country ..= Airport( Country : my country )
 
 Only those instances of **Airport** whose value for the **Country** attribute match the value of the **my country** scalar variable are selected.
+
+More generally, each instance of Airport is compared against the supplied critiera. The set of all instances that meet the critiera are output.
 
 In the context of a filter criteria expression, the `:` symbol reads as “is”, “equals” or “matches” and the `,` symbol reads as “and”. You can always substitute `==` and the `and` keyword, but these may add visual clutter, especially when multiple attributes are involved.
 
