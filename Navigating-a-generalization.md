@@ -13,7 +13,7 @@ Going the other direction, from a superclass instance downward, we need to ascer
 	        // If this is a bottom level and up is requested, clear the up request
 	        (^dir == .up)? /R38/Bottom Bank Level.Calling up.unset
 	    .Middle Bank Level:
-	        in.dir? {
+	        ^dir? {
 	            // If this is a middle level and up is requested, clear up
 	            // If this is a middle level and down is requested, clear up
 	            .up: /R38/Middle Bank Level.Calling up.unset
