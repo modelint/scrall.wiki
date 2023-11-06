@@ -6,31 +6,31 @@ Since Scrall does not support literal values, cases are only represented by enum
 
 	vehicle traversing intersection ?
 	    traffic signal? {
-	        .red : take photo -> camera
+	        _red : take photo -> camera
 	        : conserve power -> camera  // yellow and green
 	}
 
 In the above example, there is one explicit case **red** and then an “other” case which designates all other possible enumeration values. The **traffic signal** variable must have an enumeration type.  You could also have done this for the second case:
 
-	.green, .yellow : conconserve power -> camera
+	_green, _yellow : conserve power -> camera
 
 It is generally best practice to avoid use of the “other” case since its use makes it unclear that all other options were fully considered by the modeler.
 
 Here, all possible values are made explicit:
 
 	valve position? {
-		.open : close -> my valve
-		.closed : open -> my valve
+		_open : close -> my valve
+		_closed : open -> my valve
 	}
 
 In the following example cases and guards and sequence tokens are combined:
 
 	dir? {
 		// update attribute value only if input dir is different
-	    .up:
-	        !Calling up? Calling up.set <new call>
-	    .down:
-	        !Calling down? Calling down.set <new call>
+	    _up:
+	        !Calling up? Calling up.set() <new call>
+	    _down:
+	        !Calling down? Calling down.set() <new call>
 	}
 	
 	<new call> /R38/Bank Level.Request cabin()
@@ -61,9 +61,9 @@ A superclass instance’s activity may behave differently depending on the assoc
 You can then switch based on the subclass as shown:
 
 	R1? {
-	   .Fixed Wing Aircraft:  // must be a subclass name on R1
+	   _Fixed Wing Aircraft:  // must be a subclass name on R1
 	       // land on runway
-	   .Rotary Wing Aircraft:
+	   _Rotary Wing Aircraft:
 	       // land on helipad
 	}
 
