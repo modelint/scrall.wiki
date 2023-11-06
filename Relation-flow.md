@@ -19,16 +19,18 @@ In our example it is: `H \{ Pressure ; PSI, Temperature ; Degrees celsius }`. As
 
 Note that the above ordering doesn’t appear to match the table layout. That’s because sets are not ordered, thus the pairing of attribute and value names. The table representation is only a helpful visualization of the sets in a relation. The implication that there is a row and column order is a misleading artifact of the table view. The uglier set definition is the true representation and a table is just a way of illustrating a relation.
 
-That said, we will use the term “table value” to be synonymous with relation for ease of discussion. But remember that row and column order has no modeling significance.
+That said, we sometimes use the term “table value” to be synonymous with relation for ease of discussion. But remember that row and column order has no modeling significance.
+
+In the metamodel, a relation flow is subclassed as table or tuple flow. A tuple flow is simply a relation flow that must consist of a single row.
 
 ### Assignment
-Table values are assigned using the `#=` table assignment operator. The hashtag symbol was chosen because it resembles a table.
+Table values are assigned using the `#=` table assignment operator. The hash symbol was chosen because it resembles a table.
 
 Here is an example assignment:
 
-	tanks #= Tank( Temperature > in.Max temp ).( ID, Pressure,  Temperature )
+	tanks #= Tank( Temperature > ^Max temp ).( ID, Pressure,  Temperature )
 
-In this example all **ID**, **Pressure** and **Temperature** values for Tank objects with a temperature above the supplied `in.Max temp` are assigned as a table value in the `tanks` variable. As a result, the value of tanks could be something like:
+In this example all **ID**, **Pressure** and **Temperature** values for Tank objects with a temperature above the supplied `^Max temp` are assigned as a table value in the `tanks` variable. As a result, the value of tanks could be something like:
 
 	H { ID ; Nominal, Pressure ; PSI, Temperature ; Degrees celsius }, B { T { ( ID ; 12 ), ( Pressure ; 2500.0 ), ( Temperature ; 87.3 ) }, T { ( Temperature ; 32.9 ), ( ID ; 22 ), ( Pressure ; 1002.98 ) } }
 
