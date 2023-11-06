@@ -49,7 +49,7 @@ You can hop around narrowing selection quite a bit in a single line. Consider th
 
     in service shafts ..= /R1/Shaft( In service )
     best cabin .= in service shafts/R2/Cabin(1,
-	^-Estimated travel delay( To floor : in.calling floor, Calling dir: ^dir )
+        ^-Estimated travel delay( To floor : in.calling floor, Calling dir: ^dir )
     )
 
     =>> best cabin/R2/Shaft
