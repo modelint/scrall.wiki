@@ -11,7 +11,7 @@ Basic set operations such as union, intersection, subtraction (set complement) a
 
 Here the variables r, a and b are instance sets of the same class:
 
-	r ..= a ^ b // intersect
+	r ..= a ^ b // intersect (since there is a space between ^ and b)
 	r ..= a + b // union
 	r ..= a - b // subtract
 	r ..= a % b // symmetric difference
