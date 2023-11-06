@@ -6,27 +6,27 @@ Scrall does not provide a predefined list of aggregation operations. These must 
 
 Assuming an avg aggregation operation has been defined and is supported on the Altitude type, as one would expect since Altitude would be based on the Rational type, this works:
 
-	avg altitude = Aircraft(*).(Altitude).avg // same result
+	avg altitude = Aircraft(*).(Altitude).avg() // same result
 
 When the dot notation is a suffix to a projection expression on one or more attributes it must designate an aggregation.
 
 Since there is only one attribute, it can be shortened to get the same result since all attributes and all instances are implied:
 
-	avg altitude = Aircraft.Altitude.avg
+	avg altitude = Aircraft.Altitude.avg()
 
 If there are zero instances of Aircraft, the assignment will fail with a run-time error since avg would need to divide by zero and min and max are not defined for empty sets. (You CAN define max so that it approximates negative infinity as the minimum system defined value, but it’s unclear that this would be useful). So, if you are not certain to obtain at least one instance with an aggregation operation that isn’t defined on the empty set, check first as shown:
 
-	Aircraft? avg altitude = Aircraft.Altitude.avg
+	Aircraft? avg altitude = Aircraft.Altitude.avg()
 
 Above, we create a boolean condition as indicated by the `?` symbol on the right of an implicit “select all” on Aircraft. If at least one is found, the average is computed. (Technically we need only do an Aircraft(1) select, but we’ll assume that the code generation is smart enough to figure this out since the selection is not assigned and merely tested).
 
 To produce a table of heading and altitude averages, do this:
 
-	Aircraft? ha avgs #= Aircraft.(Heading, Altitude).avg
+	Aircraft? ha avgs #= Aircraft.(Heading, Altitude).avg()
 
 To get the maximum altitude of all aircraft faster than a certain speed:
 
-	Aircraft? highfast alt = Aircraft( Airspeed > s ).Altitude.max
+	Aircraft? highfast alt = Aircraft( Airspeed > s ).Altitude.max()
 
 Since there is a max symbol defined, you can do this which produces the same result:
 
@@ -34,4 +34,4 @@ Since there is a max symbol defined, you can do this which produces the same res
 
 You can specify an operation on the projected attribute as input into the aggregation like this:
 
-	totalCapacity = Duty Station.(Capacity * scale).sum
+	totalCapacity = Duty Station.(Capacity * scale).sum()
