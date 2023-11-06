@@ -6,7 +6,7 @@ In the simplest case we have the notion of a “guard”. A guard is an enabling
 
 The guard must be placed on the leftmost side of a statement, with the action block to the right as shown:
 
-	(altitude > target.Altitude)? look down -> me
+	(altitude > target.Altitude)? look down -> ME
 
 Parentheses enclose the guard so that it is easily distinguished from the enabled action. The leftmost placement along with the suffix `?` symbol establishes the expression’s role as a guard. 
 
@@ -17,7 +17,7 @@ A boolean variable often serves as a more readable guard. This is especially the
 	higher = (altitude > target.Altitude) // set guard
 	
 	// somewhere further down in the activity, use the guard
-	higher? look down -> me
+	higher? look down -> ME
 
 Parentheses are not required when you use a single variable as a guard. But they are when you do not!
 
@@ -25,11 +25,11 @@ Parentheses are not required when you use a single variable as a guard. But they
 
 To specify two mutually exclusive control outputs, add the `:` symbol and a second action block after it.
 
-	lower? look down-> me : look up-> me
+	lower? look down-> me : look up-> ME
 
 The choice between two alternate signal actions with the same sender is so common that you can imply both targets are the same by omitting the first one `:`.
 
-	lower? look down -> : look up -> me
+	lower? look down -> : look up -> ME
 
 You can use this abbreviation only when the “then” and “else” action each consists of a single signal action. And this is the only case where you may omit the target of an event action.
 
