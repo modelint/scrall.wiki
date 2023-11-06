@@ -5,7 +5,7 @@ A type might be defined such as **Valve State** with values `{ open, closed }`
 And then a variable **position** of that type would be used like so to decide which event to send:
 
 	position?
-	   .open : Close -> target valve
-	   .closed : Open -> target valve
+	   _open : Close -> target valve
+	   _closed : Open -> target valve
 
-Enumerated values are always prefaced with a `.` symbol in Scrall. In circumstances where the data type cannot be inferred from context, the data type must precede the value like this: `Valve State::closed`.
+Enumerated values are always prefaced with a `_` symbol in Scrall. In circumstances where the data type cannot be inferred from context, the data type must precede the value like this: `Valve State::_closed`.
