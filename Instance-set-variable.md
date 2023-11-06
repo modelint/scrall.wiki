@@ -34,7 +34,7 @@ Assuming that an identifier of the **Aircraft** class is **Tail number**, it is 
 
 If the aircraft is not found, zero instances are assigned and the `my aircraft` variable holds the empty set *of Aircraft instances*. You cannot, in some later assignment, assign instances of a different class to this variable. The empty set evaluates to false in a predicate:
 
-	my aircraft .= Aircraft( Tail number: in.aircraft id )
+	my aircraft .= Aircraft( Tail number: ^aircraft id )
 	my aircraft? {
 	   // at least one aircraft
 	} : {
@@ -48,7 +48,7 @@ Or you can explicitly compare against the empty set of Aircraft instances:
 
 In this selection example the class has a multiple attribute identifier:
 
-	assigned runway .= Runway( Number: directed runway, Airport: local airport code )
+	assigned runway .= Runway( Number: directed runway; Airport: local airport code ) // ; shorthand for AND
 
 Once again, one or zero instance will be assigned.
 
@@ -68,7 +68,7 @@ All instances of **Aircraft** whose **Altitude** attribute value is below the sp
 
 The **Aircraft** selection below may return zero, one or many instances:
 
-	aircraft to land ..= Aircraft( Zone: Code, Altitude < landing altitude and Ready to land )
+	aircraft to land ..= Aircraft( Zone: Code; (Altitude < landing altitude AND Ready to land) )
 
 In the statement above, the set of all **Aircraft** instances such that each instance has a value for its **Zone** attribute matching the value of the local instance’s **Code** attribute (think of it as self.Code, if that helps) and an **Altitude** attribute value less than the value of the  `landing altitude` scalar variable and a true value for the **Ready to land** attribute is assigned to the LHS.
 
@@ -85,14 +85,14 @@ To select any instance of the Aircraft class or zero if none exists, you can spe
 Here are some examples of sorting based on some criteria and then choosing one of the highest or lowest ranking instances: 
 
 	some high flying aircraft .= Aircraft(1, Altitude: > high alt )
-	lowest fastest aircraft .= Aircraft(1, ^-Altitude, ^+Airspeed )
-	fastest lowest aircraft .= Aircraft(1, ^+Airspeed, ^-Alititude )
+	lowest fastest aircraft .= Aircraft(1, ^-Altitude; ^+Airspeed )
+	fastest lowest aircraft .= Aircraft(1, ^+Airspeed; ^-Alititude )
 
 In all of these examples the RHS may yield zero or multiple instances.
 
 ### Assigning the empty set
 
-Using any instance set assignment operator, you can initialize an instance set variable to an empty set of some class as shown:
+Using any instance set assignment operator, you can initialize an instance flow to an empty set of some class as shown:
 
 	pilots aircraft .= Aircraft(0)  // Empty set is assigned
 
