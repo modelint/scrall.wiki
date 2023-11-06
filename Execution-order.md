@@ -26,7 +26,7 @@ On this diagram, classes are shown as rectangles and temporary variables appear 
 
 Upon invocation, all input parameters are considered available. The class model content is always available. A variable is available once it is initialized with a value. A sequence token is available upon completion of an associated action block.
 
-The data flows with no origin are either input parameters or data supplied or implicitly assumed in the action text. The `R2`  relationship name is taken from the **Hop** action’s path name text. The `ME.Shaft` input is implicitly assumed by context (me, in this case, is the partitioning instance for a multiple assigner, which will be some instance of Shaft). The Cabin class is specified in the path name text and we assume all class model data is available. Therefore, the **Hop** action can execute immediately when the activity starts. Note that all of the faded out actions require data which is not immediately available.
+The data flows with no origin are either input parameters or data supplied or implicitly assumed in the action text. The `R2`  relationship name is taken from the **Hop** action’s path name text. The `ME.Shaft` input is implicitly assumed by context (ME, in this case, is the partitioning instance for a multiple assigner, which will be some instance of Shaft). The Cabin class is specified in the path name text and we assume all class model data is available. Therefore, the **Hop** action can execute immediately when the activity starts. Note that all of the faded out actions require data which is not immediately available.
 
 [[images/control-flow-20.png]]
 
