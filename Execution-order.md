@@ -15,8 +15,8 @@ Let’s examine the data flow diagram for the following action from the **Search
 	destination aslev .= cabin in shaft.Ping both ways()
 	destination aslev? {
 	    Execute -> *Transfer &R53 cabin in shaft, destination aslev
-	    Transfer created -> me
-	} : No destination -> me
+	    Transfer created -> ME
+	} : No destination -> ME
 
 We can view this as the following data flow diagram:
 
