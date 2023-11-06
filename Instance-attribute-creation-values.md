@@ -4,4 +4,6 @@ For example, if you want to ensure that every instance of **Dog** has its **Dog.
 
 	new dog .= &R1 *Dog( Name: ^Supplied name )
 
+Here a new instance of Dog is created via the `*` create instance action and referenced along relationship `R1` via the `&` relate action with the instance references to assigned to the `new dog` single instance flow.
+
 And the breed will be set automatically to `"Collie"` since it wasn’t specified. The rightmost part of the action links the newly created **Dog** to the local instance, presumably **Dog Owner**, on the **R1** association.
