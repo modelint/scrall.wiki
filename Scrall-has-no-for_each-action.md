@@ -47,10 +47,10 @@ In fact, the whole thing could have been done with one line, but at some point y
 
 But the OAL solution returns an **ID** value because it is  not possible output instance references. In Scrall, we would probably just return the selected **Cabin** instance references which, could be more than one since two **Cabins** might have the same estimated delay.
 
-	=>> /Bank/Shaft( In service )/R2/Cabin( 
-			^-Estimate travel delay( Floor : /Floor.Name, Calling dir: in.Dir ) 
-		)
+    =>> /Bank/Shaft( In service )/R2/Cabin( 
+        ^-Estimate travel delay( Floor : /Floor.Name, Calling dir: ^dir ) 
+    )
 
 Now the calling action can be:
 
-	servicing shaft .= Choose shaft( 1, in.Dir )
+	servicing shaft .= Choose shaft( 1, ^dir )
