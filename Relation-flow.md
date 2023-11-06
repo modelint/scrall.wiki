@@ -1,4 +1,4 @@
-A *table variable* holds a value referred to in relational theory as a *relation*. A relation comprises a *heading* consisting of zero or more attribute:data type pairs and a *body* consisting of zero or more tuples, where each tuple supplies a value for each element in the heading.
+A *relation flow* holds a value referred to in relational theory as a *relation*. A relation comprises a *heading* consisting of zero or more attribute:data type pairs and a *body* consisting of zero or more tuples, where each tuple supplies a value for each element in the heading.
 
 Here is an example relation drawn as a table:
 [[images/table-variables-10.png]]
