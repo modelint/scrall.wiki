@@ -2,7 +2,7 @@ Scrall’s basis on data flow and relational semantics eliminates the need for a
 
 In the following example, all **Dogs** past a certain age are classified as ‘old’ by setting a status attribute.
 
-	Dog( Born < in.date).Status = .old
+	Dog( Born < ^date).Status = _old
 
 Consider this action language from the Elevator case study. Here a **Bank Level** instance (**Floor** in a **Bank**) is responding to an up/down floor call button by selecting the most suitable **Cabin** to respond to the call. Here is what it might look like in xtUML’s (BridgePoint) OAL (object action language):
 
