@@ -1,12 +1,12 @@
-## Instance set variables
+## Instance flows
 
 An *instance reference* is defined as a set of one or more values corresponding to each attribute of a class identifier. There is no concept of an internally managed handle or object id as these would leak implementation artifacts into the language. Set theory does not define or specify handles.
 
 So the only way to refer to an instance of a class is by supplying a complete set of values for one of that class’s identifiers. Later, when we talk informally about assigning an instance to a variable we really mean assigning an instance reference.
 
-An *instance set variable* holds a set of zero or more instance references on a single class.
+An *instance flow* conveys a set of zero or more instance references typed by a some class. It corresponds to the metamodel definitions of both a [Labled Flow](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Labeled-Flow) and an [Instance Flow](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Flow)
 
-An instance set variable is implicitly declared to refer to instances of a particular class by virtue of its initial assignment.
+An instance flow is implicitly declared to refer to instances of a particular class by virtue of its initial assignment.
 
 ### Instance reference assignment
 
