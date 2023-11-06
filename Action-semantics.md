@@ -20,9 +20,9 @@ The use of a text-based action language does not preclude having data flow seman
 
 The same data flow diagram in Scrall might like this:
 
-y = Scale(in.x)
-z = Filter(in.ivalues)
-result = y + z
+    y = Scale(^x) // ^ denotes that x is an input parameter
+    z = Filter(^ivalues)
+    result = y + z
 
 Here we assume that Scale and Filter are methods of the local class. Both x and ivalues are passed into the activity as parameters. The ivalues could be either a scalar value typed to hold a set of values or it could be a set of instance references  if the activity not a state activity. Since y and z are on the LHS of assignment expressions in this activity, we know that the third line cannot execute until the first two are complete. Since lines 1 and 2 have no data dependencies with one another, we know that they can be executed concurrently.  In sort, we have enough information in the text to regenerate the essential data flow graph.
 
@@ -49,13 +49,13 @@ From the DFD we can see that there are three things that can be accomplished con
 
 We can express all this in Scrall as shown:
 
-my station .= Duty Station( Number: in.station )
+    my station .= Duty Station( Number: in.station )
 
->>On Duty Controller(Time logged in: Date.HMS) &R3 my station <1>
+    >>On Duty Controller(Time logged in: Date.HMS) &R3 my station <1>
 
-<1> In use -> my station
+    <1> In use -> my station
 
-Logged in -> me
+    Logged in -> me
 
 
 The first and last lines above can execute immediately since each has all of its data available at the start. The second line migrates the instance, sets the login time and links it to the Duty Station all in one expression. It can execute as soon as the `my station` variable is set. Once this expression completes it sets the named control token `<1>` fulfills the purpose of a dashed control flow in the diagram. With `<1>` set, the third line can execute and signal the **In use** event. The control token is named just like a variable, so it could have been something like <done> or <migrated> instead.
