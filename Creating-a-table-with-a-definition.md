@@ -11,9 +11,9 @@ To create a table with multiple rows, use the `;` symbol to separate the rows:
 
 To initialize the relational true and false equivalents (see C.J. Date’s writings on tabledum and tabledee) do this:
 
-	tabledum #= false // zero attributes, zero rows
+	tabledum #= FALSE // zero attributes, zero rows
 	tabledum2 #= #[] // same result as above
-	tabledee #= true // zero attributes, one row
+	tabledee #= TRUE // zero attributes, one row
 	tabledee2 #= #[1] // same result as previous
 
 Two methods are provided to keep the syntax consistent. To keep your actions consistent and readable, choose the one method that suits you and stick to it.
