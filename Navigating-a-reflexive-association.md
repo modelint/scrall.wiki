@@ -47,10 +47,11 @@ Alternatively, you can compare to the local attribute eliminating the need for t
 ### Combined navigation and selection
 You can hop around narrowing selection quite a bit in a single line. Consider the following action language that selects one or more elevator Shafts best suited to service a floor call.
 
-	in service shafts ..= /R1/Shaft( In service )
-	best cabin .= in service shafts/R2/Cabin(1,
+    in service shafts ..= /R1/Shaft( In service )
+    best cabin .= in service shafts/R2/Cabin(1,
 	^-Estimated travel delay( To floor : in.calling floor, Calling dir: ^dir )
+    )
 
-	=>> best cabin/R2/Shaft
+    =>> best cabin/R2/Shaft
 
 In the example above, we hop to all Shafts whose **In service** attribute is true and save them in the `in service shafts` instance set variable. Then we hop to all related **Cabins ** sorting for the least returned value from the **Estimated travel delay** method invoked on each **Cabin** instance and assign one of them. The associated **Shaft** instance is then returned.
