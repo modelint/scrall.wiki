@@ -2,8 +2,8 @@ The values `TRUE` and `FALSE` are keywords in Scrall. That said, most of the cas
 
 Let’s say we have a boolean **Shuffle** attribute in a music application which either does or does not shuffle the play order in a song list.
 
-	song list.Shuffle.set() // now its value is true
-	song list.Shuffle.unset() // now its value is false
+	song list.Shuffle.set() // now its value is TRUE
+	song list.Shuffle.unset() // now its value is FALSE
 	(song list.Shuffle) ? ...  // You don't need a literal to test the value
 
 But, if you want, you can do this:
@@ -13,4 +13,4 @@ But, if you want, you can do this:
 
 There are situations where you will need the boolean value keywords such as:
 
-	=>> TRUE    // return true
+	=>> TRUE    // return TRUE
