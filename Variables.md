@@ -1,10 +1,16 @@
 # Variables
 
-When we draw an activity’s data flow diagram, an action may  output one or more intermediate results which are later referenced as inputs to one or more other actions in the same activity.
+When we draw an activity’s data flow diagram, an action may output one or more intermediate results which are later referenced as inputs to one or more other actions in the same activity.
 
 [[images/variables-10.png]]
 
-Named flows or data stores may be represented by temporary variables in action language. Input to a store may be represented by an assignment statement with the variable on the LHS. Output from a store may appear in text as a variable reference within one or more nested actions.
+Labeled flows or data stores may be represented by temporary variables in action language. Input to a store may be represented by an assignment statement with the variable on the LHS. Output from a store may appear in text as a variable reference within one or more nested actions.
+
+While it may be more familiar to think in terms of variables, you will run into some strange looking actions where variables appear to do things they shouldn't.
+
+It is best to think in terms of flows instead. So rather than say "The result of Compute() is assigned to the variable y" we would say that the Compute() action outputs its result via the labled flow x".
+
+And from here on in we will use the term labeled flow rather than variable.
 
 Variables are not necessary when the output of one expression is nested inside of another.
 
