@@ -4,17 +4,15 @@ An *instance reference* is defined as a set of one or more values corresponding 
 
 So the only way to refer to an instance of a class is by supplying a complete set of values for one of that class’s identifiers. Later, when we talk informally about assigning an instance to a variable we really mean assigning an instance reference.
 
-An *instance flow* conveys a set of zero or more instance references typed by a some class. It corresponds to the metamodel definitions of both a [Labled Flow](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Labeled-Flow) and an [Instance Flow](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Flow)
+An *instance flow* conveys a set of zero or more instance references typed by a some class. It corresponds to the metamodel definitions of both a [Labled Flow](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Labeled-Flow) and an [Instance Flow](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Flow).
 
 An instance flow is implicitly declared to refer to instances of a particular class by virtue of its initial assignment.
 
 ### Instance reference assignment
 
-The  `.=`, `..=` operators assign a value to (flow a value into) an instance set variable.
+The  `.=`, `..=` operators assign a value to (flow a value into) an instance flow.
 
 The intended cardinality (number of instance references) is signified by the choice of assignment operator. We say “intended” because the choice is generally determined by the operation on the RHS which produces the value. For readability though, it is helpful to indicate the desired cardinality so that, at a glance, the reader grasps the intended content of the variable. It is also helpful to force the modeler to be as explicit as possible about their intentions to reduce the likelihood of error.
-
-We should be clear that regardless of what cardinality is initially assigned to an instance set variable, that variable is always capable of holding zero, one or many instance references.
 
 In all cases, the LHS is an instance set variable or an input flow expecting the intended cardinality.
 
@@ -30,7 +28,7 @@ Selection using values supplied for an identifier is a common idiom in Scrall. C
 
 Here, a local **Pilot** instance locates its related **Aircraft** instance using an `aircraft id` value passed in as an input parameter.
 
-	my aircraft .= Aircraft( Tail number: in.aircraft id )
+    my aircraft .= Aircraft( Tail number: ^aircraft id ) // ^ indicates input parameter
 
 Assuming that an identifier of the **Aircraft** class is **Tail number**, it is known that the selection must yield zero or one instance. Use of the `.=` assignment operator implicitly defines `my aircraft` as an instance set variable. The type of the variable is established by the class name used in the selection expression on the RHS.
 
