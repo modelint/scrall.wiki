@@ -24,13 +24,13 @@ Note that we are hopping across an ordinal association as indicated by the “O�
 
 The repeated hop symbol `/~/`indicates continued traversal until either the criteria that follows is met or there are no more links to hop or a link back to the local instance is encountered. This last case prevents a cycle of references from being traversed endlessly.
 
-The selection predicate will often compare an attribute of the referenced class with the same attribute of the local instance. To avoid confusion, the attribute of the referenced instance is prefaced with the keyword `its`, with that of the local instance optionally left implicit. In the above example, the criteria reads: “with a greater altitude than the local instance”.
+The selection predicate will often compare an attribute of the referenced class with the same attribute of the local instance. To avoid confusion, the attribute of the referenced instance is prefaced with the keyword `ITS`, with that of the local instance optionally left implicit. In the above example, the criteria reads: “with a greater altitude than the local instance”.
 
 Now let’s say that we want the next aircraft whose altitude is near the local instance’s altitude within some higher/lower delta.
 
 	same level follow ac .= /OR3/is following/~/( (ITS.Altitude - Altitude).abs <= delta )
 
-You can see why the `its` keyword was important since we are subtracting the local instance’s **Altitude** and we need to distinguish the two.
+You can see why the `ITS` keyword was important since we are subtracting the local instance’s **Altitude** and we need to distinguish the two.
 
 Note the use of the `abs` operation to get the absolute value of the difference. We use the dot notation instead of the more familiar abs() notation. It helps clarify that we are not performing a selection on some class named “abs”.
 
@@ -40,7 +40,7 @@ Rather than closest, to find the leading aircraft that is the furthest number of
 
 Here we traverse to the furthest rather than the nearest instance away that matches the filter criteria.
 
-Alternatively, you can compare to the local attribute eliminating the need for the `its` keyword:
+Alternatively, you can compare to the local attribute eliminating the need for the `ITS` keyword:
 
 	leading higher follow ac .= /OR3/is following/~|( Altitude <= )
 
