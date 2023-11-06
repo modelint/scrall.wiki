@@ -1,4 +1,4 @@
-A method or operation can output a scalar value, a table or a set of instances. The declaration of a method or operation signature is not performed with action language. Instead, you show it in the lower compartment of whatever model element provides the method or operation (class, external entity, domain operation) and also in a comment at the top of your activity.
+A method or operation can output a scalar, relation, or instance reference set. The declaration of a method or operation signature is not performed with action language. Instead, you show it in the lower compartment of whatever model element provides the method or operation (class, external entity, domain operation) and also in a comment at the top of your activity.
 
 We use the term “output” since it more accurately reflects our data flow thinking (an activity has inputs and outputs) than the programming concept of a “return value”.
 
