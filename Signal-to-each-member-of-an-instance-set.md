@@ -6,7 +6,7 @@ One signal is sent to each instance in the target selection.
 
 	Take out of service -> my bank/R1/Shaft // All Shafts in the Bank are deactivated
 
-The `me` keyword is used when the target of the signal is the local instance.
+The `ME` keyword is used when the target of the signal is the local instance.
 
 	Continue -> ME  // Move self on to the next state
 
