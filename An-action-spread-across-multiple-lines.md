@@ -4,12 +4,13 @@ A long statement is split across lines using the back slash `\` character. You d
 
 Examples:
 
-	x = 1; y = 5  // two actions on the same line
-	a really long variable\  // Bad naming, but backslash needed
-	   name = some value
-	best cabin .= in service shafts/Cabin(1,
-	   ^-Estimated travel delay( Floor : /R4/Floor.Name, Calling dir: in.Dir )
-	) // action split across two lines using open parenthesis
+    x = 1
+    y = 5
+    a really long variable\  // Bad naming, but backslash needed
+    name = some value
+    best cabin .= in service shafts/Cabin(1,
+        ^-Estimated travel delay( Floor : /R4/Floor.Name, Calling dir: ^dir )
+    ) // action split across two lines using open parenthesis
 	
-	Set destination( Shaft ID : Shaft, Floor name : Destination )
-	   => UI // action split using single back slash
+    Set destination( Shaft ID : Shaft, Floor name : Destination )
+        => UI // action split using single back slash
