@@ -4,9 +4,9 @@ The following text is excerpted (and modified) from the book [Models to Code](ht
 
 To be truly platform independent, a model should not specify a particular sequence of computation unless that sequence must be enforced on every potential target platform. Here is an example of an arbitrary computation sequence:
 
-  y = scale(x)
-  z = filter(i1, i2, ... in)
-  result = y + z
+   y = scale(x)
+   z = filter(i1, i2, ... in)
+   result = y + z
 
 Depending on the implementation, actions 1 and 2 could be reversed or executed concurrently. Action 3, on the other hand, must wait for both actions 1 and 2 to be complete. If the action sequence as written is intended to indicate a required sequence of computation, the model is unnecessarily limiting implementation choices. This breaks the principle that the model must specify only what is required on all potential platforms. By breaking that principle, the model loses a bit of credibility. “What else in the model might I ignore?” the implementor now begins to think!
 
