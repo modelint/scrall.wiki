@@ -13,4 +13,4 @@ But, if you want, you can do this:
 
 There are situations where you will need the boolean value keywords such as:
 
-	=>> TRUE    // return TRUE
+	=>> TRUE    // output TRUE
