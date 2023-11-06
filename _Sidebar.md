@@ -13,7 +13,7 @@
 + [Variables in a data flow diagram](https://github.com/modelint/scrall/wiki/Variables)
 + [[Instance flow]]
 + [[Relation flow]]
-+ [[Scalar variable]]
++ [[Scalar flow]]
 
 ### Constants and literals
 + [Why they are problematic](https://github.com/modelint/scrall/wiki/Constants-and-literals)
