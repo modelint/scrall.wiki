@@ -11,7 +11,7 @@
 
 ### Flows
 + [Variables in a data flow diagram](https://github.com/modelint/scrall/wiki/Variables)
-+ [[Instance set variable]]
++ [[Instance flow]]
 + [[Table variable]]
 + [[Scalar variable]]
 
