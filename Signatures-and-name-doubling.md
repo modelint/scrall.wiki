@@ -16,4 +16,6 @@ Now the formal parameter names match the actual parameter names the action can b
 
     Set new dest( ^dir, ^Dest floor ) -> ME  // less clutter
 
+The match is not case sensitive, since there is a convention of using initial caps for parameter names and all lower case for flow names. So the flow name "dir" will match the parameter name "Dir".
+
 The action language is also easier to read and less trouble to write. If the actual parameter and formal names don’t match, a static error results.
