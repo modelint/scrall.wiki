@@ -11,4 +11,4 @@ A multiple assigner provides one state machine instance per instance of some des
 	my department .= /R3/Department
 	Waiting for clerk -> /R2(my department)
 
-In a state activity of either kind of assigner, the `me` keyword refers to the local state machine instance and not to any class instance.
+In a state activity of either kind of assigner, the `ME` keyword refers to the local state machine instance and not to any class instance.
