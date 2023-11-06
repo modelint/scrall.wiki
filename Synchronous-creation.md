@@ -14,7 +14,7 @@ If a class references across an association, all referential attributes must be 
 
 The following action is executed by an instance of **Owner** and provides itself as the necessary instance reference:
 
-	v .= *Owned Vehicle( License number:l ) &R1 me
+	v .= *Owned Vehicle( License number:l ) &R1 ME
 
 Since you are relating to self, you can shorten it to:
 
