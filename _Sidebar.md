@@ -12,7 +12,7 @@
 ### Flows
 + [Variables in a data flow diagram](https://github.com/modelint/scrall/wiki/Variables)
 + [[Instance flow]]
-+ [[Table variable]]
++ [[Table flow]]
 + [[Scalar variable]]
 
 ### Constants and literals
