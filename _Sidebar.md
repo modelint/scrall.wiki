@@ -70,7 +70,7 @@
   + [[Declaring output values]]
   + Output parameters
     + [[Scalar output]]
-    + [[Table output]]
+    + [[Relation output]]
     + [[Instance set output]]
     + [[Boolean evaluation output]]
 ### [[Control flow]]
