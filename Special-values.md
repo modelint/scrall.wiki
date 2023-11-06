@@ -26,18 +26,18 @@ Here we have a selector combined with a conversion operation. The selector is al
 
 For zero, it depends on your data type:
 
-	d = Duration(immediate).Seconds // gives you zero seconds
+	d = Duration[immediate].Seconds() // gives you zero seconds
 
-If no value is supplied between the parentheses or if the parentheses are omitted, the default initial value defined for the type will be assigned. Given that it is zero for the base types **Rational** and **Integer**, you can do this:
+If no value is supplied between the square braces or if they are omitted, the default initial value defined for the type will be assigned. Given that it is zero for the base types **Rational** and **Integer**, you can do this:
 
 	rzero = Rational
 	izero = Integer
 
 This trick also works if you want the current time:
 
-	now = Date.HMS  // current time is the default initial value
+	now = Date.HMS()  // current time is the default initial value
 
-Note that the **HMS** operation is defined on the **Date** type and is applied to the default current time value. There is no need for a selector since we are assuming we get the default initial value, but we do specify the conversion operation to get the date in the desired format.
+The **HMS** operation is defined on the **Date** scalar and is applied to the default current time value. There is no need for a selector since we are assuming we get the default initial value, but we do specify the conversion operation to get the date in the desired format.
 
 The same principle works with non-numeric values. Let’s say that you want to create all new instances of **Folder** with the string `“Untitled”`. Define that value as the initial default of the **Folder Name** type and you would do this:
 
