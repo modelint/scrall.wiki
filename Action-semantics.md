@@ -49,9 +49,9 @@ From the DFD we can see that there are three things that can be accomplished con
 
 We can express all this in Scrall as shown:
 
-    my station .= Duty Station( Number: in.station )
+    my station .= Duty Station( Number: ^station )
 
-    >>On Duty Controller(Time logged in: Date.HMS) &R3 my station <1>
+    >>On Duty Controller(Time logged in: Date.HMS()) &R3 my station <1>
 
     <1> In use -> my station
 
