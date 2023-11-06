@@ -5,19 +5,19 @@ The path from a subclass to a superclass instance is straightforward. Let’s ta
 Going the other direction, from a superclass instance downward, we need to ascertain the subclass instantiation. To do this we first perform a test and then continue navigation. In the case study example below, a method on the Bank Level superclass clears an up, down or up/down request based on its subclass.
 
 	R38? {
-	    .Top Bank Level:
+	    _Top Bank Level:
 	        // If this is a top level and down is requested, clear the down request
 	        // set/unset are type specific operators defined on the Boolean type
-	        (^dir == .down)? /R38/Top Bank Level.Calling down.unset
-	    .Bottom Bank Level:
+	        (^dir == _down)? /R38/Top Bank Level.Calling down.unset()
+	    _Bottom Bank Level:
 	        // If this is a bottom level and up is requested, clear the up request
-	        (^dir == .up)? /R38/Bottom Bank Level.Calling up.unset
+	        (^dir == _up)? /R38/Bottom Bank Level.Calling up.unset()
 	    .Middle Bank Level:
 	        ^dir? {
 	            // If this is a middle level and up is requested, clear up
 	            // If this is a middle level and down is requested, clear up
-	            .up: /R38/Middle Bank Level.Calling up.unset
-	            .down: /R38/Middle Bank Level.Calling down.unset
+	            _up: /R38/Middle Bank Level.Calling up.unset()
+	            _down: /R38/Middle Bank Level.Calling down.unset()
 	        }
 	}
 
