@@ -1,4 +1,5 @@
-### Outputting a table value
+### Outputting a relation
+
 Or you could output them as a single row table:
 
 	return #( angle: a, distance: d )
