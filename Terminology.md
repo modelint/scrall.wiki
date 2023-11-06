@@ -20,8 +20,8 @@ When describing a method or state activity, this refers to the class upon which 
 ### Instance
 An instance of a class. Also an object. The terms may be used interchangeably. We generally avoid use of the term “object” as it is so often confused with its implementation counterpart.
 
-### Local instance
-An instance of the local class. It is typically used when describing the starting point of relationship navigation.
+### Executing instance
+The instance that is executing the activity (state, method, operation). It is typically used when describing the starting point of relationship navigation.
 
 ### Remote instance
 An instance that belongs to some class other than the local class.
