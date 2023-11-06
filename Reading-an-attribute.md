@@ -25,13 +25,13 @@ If, on the other hand, it is possible for the RHS to yield the empty set, you sh
 Here, an Aircraft instance has a 1:0..1 association with an assigned runway. So we must verify that the `my runway` variable is not empty before performing the scalar assignment.
 
 	my runway .= /taxi to/Runway
-	my runway? takeoff heading = my runway.Heading : norunway -> me
+	my runway? takeoff heading = my runway.Heading : norunway -> ME
 
 Or you could do this:
 
 	found runway = /taxi to/Runway
 	// implicit conversion to boolean
 	(found runway)? takeoff heading = my runway.Heading
-	(!found runway)? norunway -> me
+	(!found runway)? norunway -> ME
 
 Note the use of the `=` assignment operator instead of `.=`. Since the empty set is false and one or more instances true, we can perform an implicit conversion to a boolean scalar variable. There isn’t much point in doing this here since you could just evaluate the instance set as we did in the previous example. But, in a more complex activity, you may find a need for a boolean variable assigned in this manner.
