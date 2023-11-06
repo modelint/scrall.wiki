@@ -1,22 +1,22 @@
-A *scalar variable* is similar to the familiar typed programming language variable. The term _scalar_, in this context, indicates that a corresponding value appears to be atomic from a relational point of view. The only way to get at any internal structure is through the use of type specific (non-relational) operations.
+A *scalar flow* is similar to the familiar typed programming language variable. The term _scalar_, in this context, indicates that a corresponding value appears to be atomic from a relational point of view. The only way to get at any internal structure is through the use of type specific (non-relational) operations.
 
-The type definition system for scalar values is entirely orthogonal to the xUML modeling language. Once defined, a type may be associated with one or more attributes in the class model.
+The type definition system for scalars is entirely orthogonal to the xUML modeling language. Once defined, a type may be associated with one or more attributes in the class model.
 
-The familiar unconstrained mathematical types such as Boolean, Integer, Real, Rational and String are available as system types. These are used as a basis for specifying more constrained types. Whereas the set of all possible String values of a given maximum length is quite large, the set of all legal ICAO Airport Codes is much more constrained. So a type like **ICAO Airport Code** could be defined as a constraint on the base type **String**.
+Relatively unconstrained mathematical types such as Boolean, Integer, Rational and String are available as foundational types. These are used as a basis for specifying more constrained types. Whereas the set of all possible String values of a given maximum length is quite large, the set of all legal ICAO Airport Codes is much more constrained. So a type like **ICAO Airport Code** could be defined as a constraint on the base type **String**.
 
 There is no limit to the complexity or structure of an unconstrained type.  You could, for example, define a type called **Video Image** if you like.
 
-Note that a scalar type is defined not just by defining a set of values and a structure. Operations supported by the type must also be defined.
+Note that a scalar is defined not just by defining a set of values and a structure. Operations supported by the type must also be defined.
 
 If you have a sufficiently complex type that supports an extensive set of operations on values of that type you might consider modeling it out in some domain.
 
 ### Scalar value assignment
 
-Use the `=` assignment operator to assign and implicitly declare a scalar variable.
+Use the `=` assignment operator to assign and implicitly declare a labeled scalar flow.
 
 	cabin location = /R1/Cabin.Floor
 
-Here, the type defined for the `Cabin.Floor` attribute establishes the type of the `cabin location` scalar variable.  We know it is a scalar variable because the `=` assignment operator was used.
+Here, the type defined for the `Cabin.Floor` attribute establishes the type of the `cabin location` scalar flow.  We know it is a scalar variable because the `=` assignment operator was used.
 
 If the RHS specifies an attribute of a class, you must ensure that a single instance (not zero or many) is selected, otherwise a fatal error occurs. If, for example, the relationship to **Cabin** across **R1** is 0..1, an error will occur.
 
@@ -44,20 +44,20 @@ Or:
 
 Another common case of implicit assignment is via input parameters. Here we assume that there is one integer input i, one real input r, and one PSI pressure value.
 
-	x = in.r  // x is inferred as real since in.r is a real number
-	i = in.i // i is integer since in.i holds an integer
-	c = in.pressure // c is PSI to match the in.pressure data type
+	x = ^r  // x is inferred as rational since the parameter ^r is typed as a rational number
+	i = ^i // i is typed integer since input parameter i is typed as integer
+	c = ^pressure // c is PSI to match the input parameter PSI scalar
 
-### Scalar element access
+### Scalar component access
 Now consider a **Point** and a **Rectangle** data type. The**Point** data type has two components **X** and **Y**, each of type **Position**. The **Rectangle** data type has components **Origin** of type **Point** and **Length** and **Width** each of type **Distance**.
 
-A component, computed value or operation made publicly available on this type may be accessed using dot notation.
+A component, computed value or operation made publicly available on this scalar may be accessed using dot notation.
 
 	rects origin = rect.Origin  // Assigns Origin component
 
 In the example above the **Origin** component is extracted and assigned to the variable **rects origin**. Since the component is typed as **Point**, the assignment sets the variable to the same type.
 
-If the LHS variable was previously initialized or implicitly defined as some other type, there will be an error on this assignment.
+If the LHS flow was previously explicitly or implicitly defined as some other type, there will be an error on this assignment.
 
 	x, y = rect.Origin(X, Y)
 
