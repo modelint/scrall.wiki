@@ -8,7 +8,7 @@ Assuming that the local class is **Task** with a numeric **Priority** attribute 
 
 Assuming **Commanded heading** is an attribute of the local class **Aircraft** you could do this:
 
-	Commanded heading = in.go this way  //incoming parameter assigned to local attribute
+	Commanded heading = ^go this way  //incoming parameter assigned to local attribute
 
 ### Writing an attribute for multiple instances of the same class
 You can set an attribute of multiple instances of the same class:
