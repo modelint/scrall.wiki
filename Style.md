@@ -29,5 +29,3 @@ Wait states – All Caps: `RAISING LANDING GEAR`
 
 (Note that state names are never referenced in Scrall, but it is helpful to see all of model naming conventions in one place).
 
-### Case insensitive names
-To avoid confusion and bad naming practices, symbol names are case insensitive.
