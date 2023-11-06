@@ -11,8 +11,8 @@ Below that first decision action, an expression is evaluated to decide which blo
 	    !call in progress? {
 	        // Search opposite the travel direction only if not servicing
 	        // a floor request in the current direction
-	        rev dest .= cabin in shaft.Ping( dir: Travel direction.opposite )
-	        rev dest? cabin in shaft.Travel direction.toggle
+	        rev dest .= cabin in shaft.Ping( dir: Travel direction.opposite() )
+	        rev dest? cabin in shaft.Travel direction.toggle()
 	        destination aslev .= rev dest // may be empty
 	    }
 
@@ -20,4 +20,4 @@ This example is an excerpt from the **R53** assigner state model in the Elevator
 
 After attempting to select a forward destination, `fwd dest`, the value is checked and, if a destination was found it is saved as `destination aslev`. Otherwise, if no `call in porgress` was detected the bracketed action block, which looks in the opposite direction, is executed.
 
-See the section on Conditional Execution under Control Flow for more about if-then-else processing.
+See the section on Conditional Execution under Control Flow for more about conditional processing.
