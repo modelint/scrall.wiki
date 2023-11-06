@@ -9,7 +9,7 @@
 + [[State model semantics]]
 + [[Action semantics]]
 
-### Variables
+### Flows
 + [Variables in a data flow diagram](https://github.com/modelint/scrall/wiki/Variables)
 + [[Instance set variable]]
 + [[Table variable]]
