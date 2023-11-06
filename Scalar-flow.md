@@ -61,7 +61,7 @@ If the LHS flow was previously explicitly or implicitly defined as some other ty
 
 	x, y = rect.Origin(X, Y)
 
-Note that there are two levels of extraction. This is necessary so that the X and Y elements are correctly ordered for assignment to the x, y variables. So, this is also legal:
+Note that compoent order is signficant. So, this is also legal:
 
 	y, x = rect.Origin(Y, X)
 
@@ -72,7 +72,7 @@ Any variable not currently in use may be introduced with an explicit type.
 
 There are a few cases where explicit definition of a type is required. Use the `::` symbol to associate a type with a scalar variable. It is required, for example, when you want to assign multiple attribute values. Consider a **Point** type that has components **X** and **Y**, each of type **Real**.
 
-	pt::Point(X: in.x, Y: in.y)
+	pt::Point(X: ^x, Y: ^y)
 
 In the example above, two input parameters are assigned using the **Point** type’s init operation.
 
@@ -83,6 +83,6 @@ When a scalar variable is explicitly declared it must be assigned a complete val
 
 Also you can define multiple variables in one line if they are of the same type:
 
-	pt1, pt2::Point(x: in.x, y: in.y) // both initialized to the same values
+	pt1, pt2::Point(x: ^x, y: ^y) // both initialized to the same values
 
 In the above example `pt1` and `pt2` are both initialized to the same value.
