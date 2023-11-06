@@ -2,20 +2,20 @@ Any selection on a class that projects over a subset of that class’s attribute
 
 The selection format for table values is:
 
-	<class or table>( <selection> ).( <projection> )
+    <class or table>( <selection> ).( <projection> )
 
 Here are some examples:
 
-	t1 #= Aircraft.(Altitude, Speed)  // creates a table
-	t2 #= Aircraft(1, ^+Altitude).(Altitude, Speed) // One row max table with max Altitude
-	t3 #= Aircraft(Tail Number: in.ID ) // One row max table with all attributes of Aircraft
-	rowqty = ??t3  // Number of rows in t1
+    t1 #= Aircraft.(Altitude, Speed)  // creates a table
+    t2 #= Aircraft(1, ^+Altitude).(Altitude, Speed) // One row max table with max Altitude
+    t3 #= Aircraft(Tail Number: ^ID ) // One row max table with all attributes of Aircraft
+    rowqty = ??t3  // Number of rows in t1
 
 You need not perform an assignment to create a table. You might nest a table construction or return a table as an output parameter. If you select all attributes, you will need to clarify that you want to generate a table rather than an instance set. To do this, preface your expression with the `#` symbol. For example:
 
-	=>> Aircraft // returns all Aicraft instance references
+	=>> Aircraft // outputs all Aicraft instance references
 
-	=>> #Aircraft // returns a table of all Aicraft data
+	=>> #Aircraft // outputs a relation with all Aircraft data
 
 Here is the general table construction format:
 
@@ -32,11 +32,11 @@ Here are some example expressions that construct a table:
 	#Aircraft(*).(*I1) // Instance reference table on ID1
 	#Aircraft(*).(*I2) // Instance reference table on ID2
 	#Aircraft(1).(-*I1) // All attrs except I1 of some instance
-	Aircraft(Tailnumber : in.ID).Airspeed // Airspeed table
-	Aircraft(Tailnumber : in.ID) // Yields zero or one instance reference
-	x .= Aircraft(Tailnumber : in.ID) // Assigns instance references
-	t #= Aircraft(Tailnumber : in.ID).Airspeed // Zero or one airspeed in a table
-	t2 #= Aircraft(Tailnumber: in.ID) // Zero or one row table
+	Aircraft(Tailnumber : ^ID).Airspeed // Airspeed table
+	Aircraft(Tailnumber : ^ID) // Yields zero or one instance reference
+	x .= Aircraft(Tailnumber : ^ID) // Assigns instance references
+	t #= Aircraft(Tailnumber : ^ID).Airspeed // Zero or one airspeed in a table
+	t2 #= Aircraft(Tailnumber: ^ID) // Zero or one row table
 
 So we can see that the `-` symbol excludes an attribute from a projection. Also the symbol `*In` refers to all attributes of identifier n. And `-*In` gives you all attributes except those in identifier n. And the `*` symbols selects all attributes when it appears in a projection 
 
@@ -56,13 +56,13 @@ To get a sense of how these might be useful, consider some examples:
 	speeds above ceiling #= Aircraft(Airspeed > ceiling).()
 	// returns table with zero attributes and zero or one row
 	speeds above ceiling?
-	    Speeds above ceiling -> : No speeds above ceiling -> me
+	    Speeds above ceiling -> : No speeds above ceiling -> ME
 
 You can never have duplicate rows in a table. So if six different speeds are found by the selection criteria, but zero attributes are returned we get six duplicate rows which yields a single row. If none are selected, then you get zero rows. Thus only two possible cardinalities can result when zero attributes are specified in the attribute projection expression.
 
 Unless the above is part of more intricate table actions, there is no need to resort to table operations. You could get the same result with the less obscure:
 
-	Aircraft(Airspeed > ceiling)?
-	    Speeds above ceiling -> : No speeds above ceiling -> me
+    Aircraft(Airspeed > ceiling)?
+        Speeds above ceiling -> : No speeds above ceiling -> ME
 
 (The abbreviation of omitting the target instance in the “then” part when it matches the target in the “else” part is described in the conditional execution section).
