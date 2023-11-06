@@ -27,7 +27,6 @@
 + [[Statement]]
 + [[Single line action]]
 + [[Multiple dependent actions on a single line]]
-+ [[Multiple independent actions on a single line]]
 + [[An action spread across multiple lines]]
 + [[A conditional group of single line actions]]
 + [[Comments]]
