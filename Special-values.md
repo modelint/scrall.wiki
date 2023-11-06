@@ -8,17 +8,19 @@ A type defines a set of values that can be assigned and a selector chooses one s
 
 Let’s say that we want to select the number 2 from the system defined data type **Integer**. We could then define a selector operation named “2” invoked like this:
 
-	x = Integer(two) // Probably not a great idea
+	x = Integer[2]
 
-Here’s the trick, though. You have to go in and define that selector for the relevant data type before it will work. So you shouldn’t assume that a **two** selector has been defined unless you’ve added it yourself in the type definition.
+Scrall requires the square brackets to indicate a selector operation is being invoked.
 
-For a more practical example, you could access pi like this:
+Here’s the trick, though. You have to go in and define that 2 selector for the relevant data type before it will work. So you can't just assume that you can ask for any integer value.
 
-	pi = Real(pi)
+You can define a selector to take a symbolic value like this:
+
+	pi = Rational[pi]
 
 For the temperature example:
 
-	t = Temperature(freezing h2o).DegF
+	t = Temperature[freezing h2o].DegF()
 
 Here we have a selector combined with a conversion operation. The selector is always parenthesized while the conversion operation is accessed via dot notation.
 
