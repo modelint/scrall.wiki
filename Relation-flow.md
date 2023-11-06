@@ -1,12 +1,11 @@
-A *relation flow* holds a value referred to in relational theory as a *relation*. A relation comprises a *heading* consisting of zero or more attribute:data type pairs and a *body* consisting of zero or more tuples, where each tuple supplies a value for each element in the heading.
+A *relation flow* holds a value referred to in relational theory as a *relation*. A relation comprises a *heading* consisting of zero or more attribute:scalar type pairs and a *body* consisting of zero or more tuples, where each tuple supplies a value for each element in the heading.
 
-Here is an example relation drawn as a table:
+Here is an example relation visualized as a table:
 [[images/table-variables-10.png]]
 
+Relation variables are useful for selecting, updating, computing and otherwise manipulating class model data. Standard relational operators such as restrict, project, join, union, intersect, extend and subtract are supported in Scrall. These operations are all closed under relations so that the result of any relational operation is another relation. Nested relational expressions are then possible.
 
-Table variables are useful for selecting, updating, computing and otherwise manipulating class model data. Standard relational operators such as restrict, project, join, union, intersect, extend and subtract are supported in Scrall. These operations are all closed under relations so that the result of any relational operation is another relation. Nested relational expressions are then possible.
-
-For example, you can use tables to grab a subset of instances of some class based on some criteria across a subset of the attributes of those instances, then join those across a relationship path to some subset of attributes of related instances in a destination class and then further subset your columns and rows until you arrive at a single piece of data as an answer to whatever query you originally intended. In many cases you can do the same by merely navigating associations using instance references only. But there are times when you want to perform a powerful and precise operation that can only be neatly handled with tables.
+For example, you can use relations to grab a subset of instances of some class based on some criteria across a subset of the attributes of those instances, then join those across a relationship path to some subset of attributes of related instances in a destination class and then further subset your columns and rows until you arrive at a single piece of data as an answer to whatever query you originally intended. In many cases you can do the same by merely navigating associations using instance references only. But there are times when you want to perform a powerful and precise operation that can only be neatly handled with tables.
 
 First generation xUML action languages did their best in the late 90’s-00’s to camouflage the details of relational mechanics to make it easier to appeal to the sensibilities of object oriented developers. It didn’t work.
 
@@ -14,11 +13,11 @@ But it is precisely those relational mechanics that give xUML its platform indep
 
 ### More about relations
 
-While a relation can be viewed as a table, it is more accurately defined in terms of sets and ordered pairs. We start with sets H and B representing the heading and body components. Set H is a set of zero or more ordered pairs such that the first element of an ordered pair is an attribute name and the second element is a scalar data type.
+While a relation can be viewed as a table, it is more accurately defined in terms of sets and ordered pairs. We start with sets H and B representing the heading and body components. Set H is a set of zero or more ordered pairs such that the first element of an ordered pair is an attribute name and the second element is a scalar (non-relational) data type.
 
 In our example it is: `H \{ Pressure ; PSI, Temperature ; Degrees celsius }`. As this is a set, no ordering is implied and there can be no duplicates. In other words, the same attribute name cannot appear twice in a header. A body is a set of zero or more tuples where each tuple holds a value corresponding to each attribute in the heading. Our example relation has this body:  `B { T { ( Pressure ; 2500.0 ), ( Temperature ; 87.3 ) }, T { ( Temperature ; 32.9 ), ( Pressure ; 1002.98 ) } }`.
 
-Note that the above ordering doesn’t appear to match the table layout. That’s because sets are not ordered, thus the pairing of attribute and value names. The table representation is only a helpful visualization of the sets in a relation. The implication that there is a row and column order is a misleading artifact of the table view. Always remember that the uglier set definition is the true representation and that a table is just one way of viewing a relation.
+Note that the above ordering doesn’t appear to match the table layout. That’s because sets are not ordered, thus the pairing of attribute and value names. The table representation is only a helpful visualization of the sets in a relation. The implication that there is a row and column order is a misleading artifact of the table view. The uglier set definition is the true representation and a table is just a way of illustrating a relation.
 
 That said, we will use the term “table value” to be synonymous with relation for ease of discussion. But remember that row and column order has no modeling significance.
 
