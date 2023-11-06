@@ -4,4 +4,4 @@ The rename `>>` symbol becomes an extend operator if it has nothing on the left 
 
 	ftemps #= ctemps[>>Fahrenheit(Celsius.toFdeg())].(Fahrenheit)
 
-We start with the ctemps table which as only one column named Celsius. It is extended by adding a Fahrenheit column who’s value will be the Celsius temperature with the toFdeg conversion invoked. We assume that the temperature type provides this conversion operation.
+We start with the ctemps table which as only one column named Celsius. It is extended by adding a Fahrenheit column who’s value will be the Celsius temperature with the toFdeg conversion invoked. We assume that the temperature scalar provides this conversion operation.
