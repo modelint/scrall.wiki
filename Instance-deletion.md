@@ -11,5 +11,15 @@ In the example above, all instances in the instance set variable `ac` are immedi
 
 As with most operations on an instance set variable, there is no special consequence or error in the case of an empty set.
 
+You can also delete multiple instance sets with a single action. This is necessary when two instances are related by an unconditional association or a generalization.
+
+Let's say, for example that you have a generalization R12 such that an Aircraft is either a Helicopter or a Fixed Wing Aircraft. Assuming you have a labeled flow named landed helicopter that you want to delete, you must ensure that both the superclass and the subclass instance is removed in the same action.
+
+Otherwise, you could end up with a superclass instance of Aircraft with no corresponding subclass instance during the time interval when your Activity is executing that could potentially be accessed by some other Action. To delete them with the same Delete Action, do this:
+
+    !* landed helicopter, landed helicopter/R12/Aircraft
+
+
+
 ## Asynchronous deletion (with an event)
 Deleting with an event is simply a matter of sending a normal event to the instance you want to delete. Presumably that event will cause a state transition to a deletion state in the target class. Since there’s nothing special about a deletion event, there is no special Scrall syntax.
