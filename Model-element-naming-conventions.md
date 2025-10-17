@@ -2,11 +2,11 @@ I cannot overstate the value of strict adhererence to a naming convention, espec
 
 This isn't just about making the models pretty or satisfying an obession for neatness.
 
-It's about getting your models up and running as soon as possible and not having to spend forever chasing down minor bugs.
+It's about getting your models up and running as soon as possible and not having to waste half a day chasing down a minor mis-naming bug, that, for the life of you, you just don't see.
 
-For example, let's say that during execution your models keep breaking for some reason. And it turns out its because of a subtle typo in a name that you just aren't seeing.  If you follow naming conventions you are much more likely to see that you specified a type where an attribute name should have been since you notice the initial caps in each of the name's words.
+Let's say that during execution, your models keep breaking for some reason. And it turns out its because of a subtle typo in a name or a name in the wrong place. If you follow naming conventions you are much more likely to notice the type name where an attribute name should have been because you saw the initial caps in each of the name's words and knew that couldn't be right!
 
-That's just one example of many, in my experience, where I saw a problem immediately simply by noticing a name out of place.
+This kind of thing happens all the time and I am always grateful when my naming conventions help me recognize an error on the spot.
 
 
 ### Class mames
