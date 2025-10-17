@@ -46,11 +46,17 @@ First word in initial caps
 
 All words lower case
 
+    next dest
+
 #### Event names
 
 First word in initial caps
 
+    Goto floor
+
 #### Type names
 
 Each word has initial cap
+
+    Level Name
 
