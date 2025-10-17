@@ -8,6 +8,10 @@ Let's say that during execution, your models keep breaking for some reason. And 
 
 This kind of thing happens all the time and I am always grateful when my naming conventions help me recognize an error on the spot.
 
+Here I describe the naming conventions that I use, some of which are enforced by the scrall parser.
+
+Feel free to invent your own and fork the parser accordingly. But if you would rather use your time building models, I recommend just using my admittedly arbirary, yet consistent, choices for naming model elements.
+
 
 ### Class mames
 
