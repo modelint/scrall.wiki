@@ -13,15 +13,21 @@ Here I describe the naming conventions that I use, some of which are enforced by
 Feel free to invent your own and fork the parser accordingly. But if you would rather devote your valuable getting systems built, I recommend just adopting my somewhat arbirary, yet consistent, choices for naming model elements.
 
 
-### Class mames
+### Class names
 
-All words in title case
+Initial capital for each word
+
+    Accessible Shaft Level
 
 ### Attribute names
 
 Initial cap first word only
 
+    Destination floor
+
 ### State names
+
+Wait states are exited with an [[Interaction Event]] while transitory states exit on a [[Completion Event]].
 
 #### Wait states
 
