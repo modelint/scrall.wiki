@@ -27,6 +27,12 @@ Initial cap first word only
 
     Destination floor
 
+### Method names
+
+Intial cap first word only
+
+    Compute average speed()
+
 ### State names
 
 Wait states exit when an [[Interaction Event]] occurs while transitory states exit on a self generated [[Completion Event]].
