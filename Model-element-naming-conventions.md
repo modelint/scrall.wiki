@@ -10,7 +10,7 @@ This kind of thing happens all the time and I am always grateful when my naming 
 
 Here I describe the naming conventions that I use, some of which are enforced by the scrall parser.
 
-Feel free to invent your own and fork the parser accordingly. But if you would rather use your time building models, I recommend just using my admittedly arbirary, yet consistent, choices for naming model elements.
+Feel free to invent your own and fork the parser accordingly. But if you would rather devote your valuable getting systems built, I recommend just adopting my somewhat arbirary, yet consistent, choices for naming model elements.
 
 
 ### Class mames
