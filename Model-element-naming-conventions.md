@@ -27,16 +27,20 @@ Initial cap first word only
 
 ### State names
 
-Wait states are exited with an [[Interaction Event]] while transitory states exit on a [[Completion Event]].
+Wait states exit when an [[Interaction Event]] occurs while transitory states exit on a self generated [[Completion Event]].
 
 #### Wait states
 
 All letters in capitals
 
+    STOPPED AT FLOOR
+
 #### Transitory states
 
 First word in initial caps
 (question mark at end of name allowed)
+
+    Requests pending?
 
 #### Parameter names
 
