@@ -27,7 +27,7 @@ Initial cap first word only
 
     Destination floor
 
-### Method names
+### Method and external operation names
 
 Intial cap first word only
 
