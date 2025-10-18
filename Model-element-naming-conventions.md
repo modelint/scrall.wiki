@@ -35,7 +35,7 @@ Intial cap first word only
 
 ### State names
 
-Wait states exit when an [[Interaction Event]] occurs while transitory states exit on a self generated [Completion Event](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Completion-Event).
+Wait states exit when an [Interaction Event](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Interaction-Event) occurs while transitory states exit on a self generated [Completion Event](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Completion-Event).
 
 #### Wait states
 
