@@ -98,7 +98,7 @@
 
 ### Grammar and parsing notes
 
-#### [Grammar Diagram](https://github.com/modelint/scrall/blob/main/technotes/Scrall%20grammar%20diagram.pdf)
+#### [Grammar Diagram](https://github.com/modelint/scrall/blob/refine/technotes/Scrall%20grammar%20diagram.pdf)
 
 #### [[Top level organization of execution]]
 #### [[Parsing sequenced statement sets]]
