@@ -11,7 +11,7 @@ There are two ways to define an ordered set of instances. You can use a reflexiv
 	}
 
 
-	<< Aircraft( +^Altitude, -^Airspeed ) >> {
+	<< Aircraft( ^+Altitude, ^-Airspeed ) >> {
 	   LOG.LogData( Item1: Altitude, Item2: Airspeed )
 	}
 
