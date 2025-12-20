@@ -65,21 +65,27 @@ Min and max comparisons are represented by the `^+` and `^-` unary operators. Th
 
 	fastest aircraft ..= Aircraft( ^+Airspeed )
 	slowest aircraft ..= Aircraft ^-Airspeed )
-	allbut fastest aircraft ..= Aircraft( not ^+Airspeed )
+	allbut fastest aircraft ..= Aircraft(*) - Aircraft(^+Airspeed )
 
 Note the usage of the multiple instance reference assigner. Multiple aircraft may be flying at the same speed! If you only want one, specify `1` cardinality
 
 More than one ordering comparison may be used and applied in the left to right order:
 
-	next tasks ..= Task( ^+Priority, ^-Time submitted )
+	next tasks ..= Task(^-Time submitted)(^+Priority)
 
-The selection above is the set of Tasks with the highest priority and then, among those, the set with the earliest submission time. So the ordering is significant.
+The selection above is the set of Tasks with the highest priority and then, among those, the set with the earliest submission time. So the ordering is significant. Note that the first ordering applied is rightmost.
 
 In the previous example, multiple instances may be selected.  There could be many **Tasks** at the same **Priority**, submitted at the same time, for example. But it is possible to select an arbitrary instance among those selected:
 
-	next task .= Task(1, ^+Priority, ^-Time submitted )
+	next task .= Task(1, ^-Time submitted)(^+Priority)
 
 Here, both cardinality and selection criteria are specified. In this case, zero or one instance will be selected, but the zero case would only occur when the cardinality of **Task** is also zero.
+
+You could also do:
+
+	next task ..= Task(^-Time submitted)(1, ^+Priority)
+
+Only one highest priority tasks are chosen and then fed into the the time submitted ordering. If there are multiple highest priority tasks (all at the same priority) one or more of these may share the same least time submitted values and, hence, multiple instances could be assigned to next task.
 
 ### Returning at most one instance
 
