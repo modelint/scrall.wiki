@@ -71,13 +71,13 @@ Note the usage of the multiple instance reference assigner. Multiple aircraft ma
 
 More than one ordering comparison may be used and applied in the left to right order:
 
-	next tasks ..= Task( ^+Priority; ^-Time submitted )
+	next tasks ..= Task( ^+Priority, ^-Time submitted )
 
 The selection above is the set of Tasks with the highest priority and then, among those, the set with the earliest submission time. So the ordering is significant.
 
 In the previous example, multiple instances may be selected.  There could be many **Tasks** at the same **Priority**, submitted at the same time, for example. But it is possible to select an arbitrary instance among those selected:
 
-	next task .= Task(1, ^+Priority; ^-Time submitted )
+	next task .= Task(1, ^+Priority, ^-Time submitted )
 
 Here, both cardinality and selection criteria are specified. In this case, zero or one instance will be selected, but the zero case would only occur when the cardinality of **Task** is also zero.
 
@@ -87,7 +87,7 @@ For activities that return a value, such as a class method, you may want to retu
 
 Let’s say, for example, the earlier example was in a class method that returns at most one task instance reference. In that case you could write this:
 
-	=>> Task(1, ^+Priority; ^-Time submitted )
+	=>> Task(1, ^+Priority, ^-Time submitted )
 
 The `=>>` symbol means “return”. The calling action should be able to handle a returned empty set.
 
