@@ -93,7 +93,9 @@ For activities that return a value, such as a class method, you may want to retu
 
 Let’s say, for example, the earlier example was in a class method that returns at most one task instance reference. In that case you could write this:
 
-	=>> Task(1, ^+Priority, ^-Time submitted )
+	=>> Task(1, ^-Time submitted)(^+Priority)
+
+By ensuring that the leftmost selection specifies a 1 cardinality, we know that at most one instance reference will be output.
 
 The `=>>` symbol means “return”. The calling action should be able to handle a returned empty set.
 
