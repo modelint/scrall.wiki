@@ -14,7 +14,7 @@ Please see the actual [grammar file](https://github.com/modelint/scrall/blob/mai
 |        | computation   | type specific op (multiply)
 | `=`      | all           | scalar value assignment
 | `#=`     | all           | table value assignment
-| `#.=`    | all           | assign at most one tuple
+| `||=`    | all           | assign at most one tuple
 | `.=`     | all           | assign at most one instance
 | `..=`    | all           | assign 0, 1 or many instances
 | `0`      | restriction   | select no instances
