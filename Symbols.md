@@ -71,7 +71,5 @@ Please see the actual [grammar file](https://github.com/modelint/scrall/blob/mai
 | `?` | after boolean expr | if-then
 | `?` | after enum value | switch
 | `?` | suffix in output expression | output boolean value
-| `>>>` | assertion
-
 
 
