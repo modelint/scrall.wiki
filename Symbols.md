@@ -1,3 +1,10 @@
+I created this table early on in Scrall's development and have not updated it much. Not all of these have been implemented, some might be removed, and there could be additional items in the final grammar.
+
+See the actual [grammar file](https://github.com/modelint/scrall/blob/main/src/scrall/parse/scrall.peg) for the definitive set of symbols and keywords here:
+
+
+
+
 | Symbol | Context       | Usage      
 |--------|---------------|-----------
 | `*`      |  `*<Class>`     | create instance 
